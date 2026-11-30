@@ -461,3 +461,7 @@ approved omission or brief argument is part of the local detail budget and
 must not be repeatedly treated as a defect. This exception is scoped to the
 identified passage and does not certify mathematical correctness. Independent
 readers receive only the permitted neutral contract, not the private registry.
+
+## Indexing and decay scales
+
+For a manuscript adopting zero-based natural numbers, write the index set as $\mathbb Z_{\ge 0}$ and start sequences at zero. A geometric scale $2^{-n}$ is defined at the initial index. Check base cases, total weights and constants whenever changing the indexing of an existing argument.

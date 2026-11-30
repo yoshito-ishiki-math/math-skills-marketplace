@@ -30,12 +30,28 @@ class PortableToolsTests(unittest.TestCase):
             raw=b'\\documentclass{article}\n\\begin{document}\nWe obtain the desired bound.\n\nIt remains to prove the assertion.\n\\end{document}\n'
             (source/'sample.tex').write_bytes(raw)
             record=dict(id='sample',work='sample',role='primary',path='sample.tex',sha256=hashlib.sha256(raw).hexdigest())
-            manifest=base/'manifest.json';manifest.write_text(json.dumps({'records':[record]}))
-            choices=base/'choices.json';choices.write_text(json.dumps([['derive','obtain','inference','Only when the meaning matches.']]))
+            profile = base / 'profile'
+            references = profile / 'references'
+            references.mkdir(parents=True)
+            publication = base / 'published'
+            publication.mkdir()
+            manifest = references / 'style-corpus.json'
+            manifest.write_text(json.dumps({'records': [record], 'source_root_hint': str(source),
+                                            'publication_root_hint': str(publication)}))
+            choices=references/'lexicon-choices.json';choices.write_text(json.dumps([['derive','obtain','inference','Only when the meaning matches.']]))
             args=['--manifest',manifest,'--root',source]
             self.run_script(SCRIPTS/'style_corpus.py',*args)
             build=[*args,'--choices',choices,'--output',base/'output']
             self.run_script(SCRIPTS/'build_lexicon.py',*build)
+            from_profile = base / 'from-profile'
+            self.run_script(SCRIPTS/'build_lexicon.py', '--skill', profile, '--output', from_profile)
+            files = {'vocabulary-index.json', 'contextual-lexicon.json', 'contextual-lexicon.md'}
+            self.assertEqual({p.name for p in from_profile.iterdir()}, files)
+            for name in files:
+                self.assertEqual((base/'output'/name).read_bytes(), (from_profile/name).read_bytes())
+            self.run_script(SCRIPTS/'build_lexicon.py', '--manifest', manifest, '--output', base, ok=False)
+            self.run_script(SCRIPTS/'build_lexicon.py', '--skill', profile, '--output', publication, ok=False)
+            self.assertEqual(list(publication.iterdir()), [])
             report=json.loads(self.run_script(SCRIPTS/'lookup_lexicon.py','--references',base/'output','--word','obtain').stdout)
             self.assertEqual(report['evidence']['primary_occurrences'],1)
             self.assertEqual(report['evidence']['examples'][0]['path'],'sample.tex')

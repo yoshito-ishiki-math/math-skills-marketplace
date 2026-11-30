@@ -10,6 +10,21 @@ scope, authorial voice, and explicit decisions. Ordinary work stays with one
 writer. Review evidence, edit authority, mathematical correctness, and build
 health remain separate.
 
+Give each numbered result one independently citable conclusion and explicitly connect each additional hypothesis to its conclusion. See [One conclusion per numbered result](references/paper-writing.md#one-conclusion-per-numbered-result).
+When shortening proofs, consult the designated sources for a result that directly supplies the claim. Cite it at the statement and retain any argument needed to apply it. See [Citing prior work](references/paper-writing.md#citing-prior-work).
+When a proof takes an intersection, restricts or composes maps, or passes to a limit, write the operation in notation where it occurs. Name its inputs and result, then explain what justifies the step and what follows. See [Writing the operation in symbols](references/paper-writing.md#writing-the-operation-in-symbols).
+
+Specify the metric when introducing a metric space. For families, point pairs and subsequences, consult the [metric-space and index conventions](references/manuscript-local-conventions.md#metric-spaces-families-and-points).
+Put each term in `\emph{...}` where it is defined, both in numbered definitions and in running prose. See [Formal definitions and constructions](references/paper-writing.md#formal-definitions-and-constructions).
+
+## Natural numbers, sequence indices, and decay scales
+
+State the indexing convention before using it. For a manuscript that adopts
+zero-based indices, use `\Z_{\ge 0}` for the index set and check the initial
+term, recurrence and summation range. A scale such as $2^{-n}$ works at zero
+and can replace $1/n$ when the proof permits it. Follow the manuscript's
+chosen convention throughout.
+
 ## Establish scope and load the relevant guidance
 
 Identify the manuscript, current revision, requested deliverable, edit authority,
@@ -24,12 +39,23 @@ Continue independent in-scope work while that decision is pending.
   [paper-writing guide](references/paper-writing.md). Reuse them within the
   session unless they change. An exact mechanical correction needs the local
   context and applicable rules, not an unrelated whole-paper review.
+- When a passage is unclear, identify the object or inference a reader cannot
+  recover. Consult the [six worked revisions](references/worked-revisions.md)
+  to decide when to show a calculation, specify an application of a source,
+  change the notation or figure, or update a companion manuscript.
+- When a proof requires a common choice on a neighborhood, uses a common ambient
+  space, or asserts continuity or semicontinuity on varying fibers, consult
+  [Constructions on varying spaces](references/parameter-dependent-constructions.md).
+  The same guide treats statements obscured by choices of representatives.
 - Use [workflow](references/workflow.md) for scope, revision, adjudication, and
-  finish decisions. Read the sections for the current route; independent-review
+  finish decisions. For selective acceptance, an audit with pending marks, or
+  synchronization from an adopted text, see [Bilingual revisions and Kicho redlines](references/workflow.md#bilingual-revisions-and-kicho-redlines).
+  Read the sections for the current route; independent-review
   sections apply only to explicit delegation.
 - For optional source-based wording evidence, use [corpus retrieval](references/corpus-method.md)
   only with an owner-designated private corpus. No corpus or personal wording
   choices are bundled. Historical usage does not override current directions.
+
 - Before changing or reviewing proof detail, locate the paper's durable owner
   decisions and apply [the proof-detail policy](references/owner-proof-decisions.md).
   Preserve approved omissions and short arguments within their recorded scope.
@@ -40,9 +66,10 @@ Continue independent in-scope work while that decision is pending.
   Use only the parts needed by the host and requested edit.
 - For mathematical illustrations, diagrams, or changes to their placement,
   read [mathematical figures](references/mathematical-figures.md).
-- When a local notation or formatting choice conflicts with a shared default,
-  use [local conventions](references/manuscript-local-conventions.md) to resolve
-  its authority and scope. Examples illustrate reconciliation, not defaults.
+- When learning writing conventions from an earlier chat, match the author’s
+  correction to the wording or notation adopted in the manuscript. Use
+  [local conventions](references/manuscript-local-conventions.md) to determine
+  where the decision applies.
 
 For a requested challenging exposition audit, or a concrete quantifier or
 logical-dependency ambiguity in an authorized review, use
@@ -67,9 +94,11 @@ its body layout, and the absence of editorial marks.
 
 **Lightweight, default.** Read enough manuscript context for the requested scope,
 draft or revise, review the affected exposition, repair accepted issues, and
-finish with proportional validation. A whole-paper request covers the whole
-paper; a named-section request does not authorize sibling changes. Report the
-review as writer-side or single-context.
+finish with proportional validation. A request to check every numbered result
+or every citation covers all such instances in the active manuscript and its
+appendices, including those outside the example that prompted the request.
+For a section-specific edit, keep to the named section. Report the review as
+writer-side or single-context.
 
 **Heavyweight, explicitly delegated.** Use the independent-review section of
 [workflow](references/workflow.md) and the selected protocol in
@@ -85,11 +114,11 @@ to account for its findings without changing its literal verdict.
 ## Finish the requested work
 
 Carry the authorized work through necessary repairs and the host's applicable
-checks, rather than stopping at the first draft. Match validation to what
-changed; batch independent checks and rerun only affected checks after a
-failure or further edit. Compile and inspect manuscript artifacts when the
-change or host workflow requires it. Do not launch unrelated tests or another
-review simply because the previous checks passed.
+checks. Use [validation and finish](references/workflow.md#validate-and-finish-either-mode)
+for coverage and completion criteria, and [running checks](references/validation.md)
+for the project's available checks. The
+writing standards define what to inspect; they do not require separate repeated
+passes over the same unchanged text.
 
 Report the delivered scope, actual validation and its limits, any remaining
 owner dependency, and the relevant working-tree state. Preserve evidence

@@ -5,6 +5,8 @@ proof omission, a deliberately short argument, or an explicit owner decision
 about proof detail. It applies to direct and independent exposition review.
 It does not authorize a proof audit, a manuscript edit, or another reviewer.
 
+Use [Citing prior work](paper-writing.md#citing-prior-work) for a known result established by a cited passage. The records below concern author decisions about the level of detail in the manuscript’s own reasoning.
+
 ## Durable record owned by the paper
 
 The writer maintains the record in the paper workspace, not in global model
@@ -99,6 +101,8 @@ may be reported. Identify the new issue, the decision ID, and why that issue
 falls outside the approved omission. “A proof is absent”, “I would add more
 detail”, or “the reviewer is new” is not a reopening reason. A reader's own
 unfamiliarity does not override the recorded intended background.
+
+A proof may require both an attribution and a calculation. If the source proves an identity only for positive denominators, check where the denominator could vanish in the current argument. Preserve an approved omission wherever its recorded hypotheses apply.
 
 Preserve actual reading observations. An inference or pause within the accepted
 detail budget may remain journal evidence without becoming a blocking expansion

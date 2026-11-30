@@ -7,6 +7,13 @@ not its authority: direct review stays in one context, and independent review
 still requires explicit delegation. It is not a fourth isolated-reader mode
 and does not turn an exposition review into proof certification.
 
+At a subsection opening, the hypotheses of a theorem, a symbol's first use in
+a proof, or a caption, try to identify the object using the material available
+there. If the reader stalls, locate the exact passage and the first inference
+that fails. A missing claim, a missing substitution, and a proof the reader
+cannot find require different repairs. Use the [worked revisions](worked-revisions.md)
+for examples when drafting a repair.
+
 Prioritize hidden mathematical structure over vocabulary replacement. Apply
 the rules in [author-style.md](author-style.md), especially quantification,
 local dependencies, self-contained operators, and display roles:

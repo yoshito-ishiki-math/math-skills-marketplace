@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 — 2026-11-30
+
+- Import all 39 source files from [v0.2.0](https://github.com/yoshito-ishiki-math/math-paper-skills/releases/tag/v0.2.0) at commit `964f68bbfe6a37f200041f8eb6929ae946754759`.
+- Bundle the writing, independent-review and paragraph-ID skills. The vocabulary builder accepts explicit corpus files or a designated private profile.
+- Add worked mathematical revisions, parameter-dependent constructions, selective redline acceptance and bilingual synchronization.
+
 ## 0.1.3 — 2026-10-08
 
 - Sync the public source to commit `ffe72aaa250e057d55827f33b3fa13bd5451f9b2`.

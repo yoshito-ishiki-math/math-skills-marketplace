@@ -6,6 +6,32 @@ exposition, not merely TeX syntax or PDF layout. A host project may add local
 authorship, formatting, evidence, or publication conventions, but those local
 rules do not replace this standard.
 
+## One conclusion per numbered result
+
+Give each numbered result an independently citable conclusion. For example, the linearity of an operator and a description of its kernel can have separate labels and proofs if later arguments invoke them separately. Preserve a common witness when one object must satisfy several conditions. An equivalence or an existence-and-uniqueness statement also forms one conclusion.
+
+Introduce the objects before connecting each additional hypothesis explicitly to the conclusion. For example, let $P$ be a linear endomorphism of a vector space. If $P^2=P$, then $P$ fixes every point of its image. Introduce notation used only for the proof after the statement. For a corollary that uses an intermediate bound, label the bound in the original proof and show where the further hypothesis enters. Follow cross-references after splitting statements. Check the placement of the end-of-proof symbol in the compiled file.
+
+## Citing prior work
+
+Give the author and the result number in the edition consulted. Use the optional argument of the citation command to identify the theorem, equation or example. Put the citation in a heading or preceding sentence when quoting a known result. When an argument derives a further conclusion, give the citation at the step where its hypotheses have been checked. In Japanese, place a supporting citation in a single pair of parentheses before the sentence-ending punctuation.
+
+For joint results, verify each author's surname and distinguish the hypotheses proved by the original authors from those used in a later generalization. A theorem used several times can be stated once among the preliminaries. Each application still needs to establish its own hypotheses. If the later proof uses a quantitative estimate, include the estimate itself in the statement.
+
+When shortening a proof, look for a direct result in the designated library or original papers. An exercise, a worked example, a numbered result and a passage in its proof require different locators. If a source gives an infimum and the paper needs attainment, cite the infimum and prove attainment. For a whole-manuscript citation review, follow the active master file through abstracts, headings, proofs, footnotes, captions and appendices. Match each use to the passage and edition that support it.
+
+## Introducing notation and naming objects
+
+Define the symbols needed to read each result. Verify the domain, codomain and boundary convention of an established definition before adopting its name. For example, distinguish a function value $f(a)$ from the evaluation map $f\mapsto f(a)$. If a construction descends to equivalence classes, show the identity that makes the value independent of the representative.
+
+### Writing the operation in symbols
+
+Give the inputs and result when taking an intersection, restricting or composing maps, changing variables or passing to a limit. For $h\colon X\to Y$ and sets $B_i\subseteq Y$, the identity
+\[
+h^{-1}\!\left(\bigcap_i B_i\right)=\bigcap_i h^{-1}(B_i)
+\]
+holds because a point $x$ belongs to the left side precisely when $h(x)\in B_i$ for every $i$. Connect the equality to the membership or containment needed in the argument. For a limit, supply the index and mode of convergence.
+
 ## Authorship metadata
 
 Do not invent or infer an author's name, affiliation, address, email address,
@@ -14,6 +40,10 @@ hand. If none is supplied, omit it or use an unmistakable placeholder according
 to the requested deliverable and any host-project convention.
 
 ## 1. Write for a forward reader
+
+Before deleting a reformulation or display, trace its uses in later proofs, examples and questions, including uses without a cross-reference. Retain any condition that identifies the scope of a later claim.
+
+Assess an improved constant by what it buys in a later result. A smaller error bound may enlarge the range of parameters in a corollary. Once a bound proves continuity of an interpolation, optimality of the constant is a separate question. Include a sharpness argument when it serves an aim of the paper, a later deduction, or an explicit request from the author. When dropping an extremal example, retain the inequality and proof that are used, and update any references to the example.
 
 Write for a mathematician who has the background explicitly assumed by the
 paper but has not read the research ledger, internal proof notes, earlier agent
@@ -213,6 +243,8 @@ only when it names a genuine mathematical object or condition and will be used
 consistently. Recall a less familiar standard term when its precise meaning is
 load-bearing or when the expected audience may not share one convention for it.
 
+For a quantity central to an argument, explain what it measures. For instance, for real-valued continuous functions $f$ and $g$ on a nonempty compact set $K$, the number $\max_{x\in K}|f(x)-g(x)|$ is their greatest pointwise discrepancy on $K$.
+
 Bad:
 
 > The defect of \(f\) vanishes.
@@ -275,6 +307,12 @@ to explain the purpose and logical role of the relation.
 
 ### Formal definitions and constructions
 
+Put each term in `\emph{...}` in the sentence that defines it. For example,
+write `A probability measure has \emph{full support} if every nonempty open set has positive measure.`
+Apply this to inline definitions and to each name introduced in a definition
+with several terms. Keep the defining formula and source citation outside the
+emphasis. Use ordinary text for subsequent mentions.
+
 Choose between a numbered environment and an inline introduction according to
 the later mathematical role of the notion. Use a `Definition` environment for a
 named notion which has a continuing role, especially when it is used in several
@@ -308,6 +346,18 @@ when it is short, or in a separate result when it is substantial.
 
 Keep a definition in prose when it is a standard one-sentence reminder, local
 notation, or a term used only in the immediately following argument.
+
+If a map must work for all parameters, specify which data determine it before
+choosing those parameters. When membership in the intended codomain needs an
+estimate, define the map in the ambient space and prove the estimate before
+restricting its codomain. In an exposition of a construction, write enough for
+the reader to construct the object, such as the point set and basic neighborhoods
+of a space or the input and action of an operator.
+
+When a threshold defines the object, state the rule before illustrating the
+boundary. For an open $r$-chain from $x$ to $y$, specify a finite sequence
+with $x_0=x$, $x_n=y$, and $d(x_i,x_{i+1})<r$ for every $0\leq i<n$.
+The closed-chain condition permits equality.
 
 Bad:
 
@@ -354,7 +404,24 @@ Better:
 > We count finite partially ordered sets according to their number of elements
 > and derive a recurrence for these numbers.
 
+Check adjectives in the title against the definitions. For instance, “the
+hyperspace of nonempty compact subsets” tells the reader precisely which sets
+are compact. In the introduction identify who posed the question, the
+hypotheses of the earlier results, and the conclusion now obtained.
+If the result justifies adopting a hypothesis in subsequent work, identify
+the implication that supplies that justification.
+
 ### Give the introduction its own job
+
+Introduce a requested proof sketch as such. Trace the construction, the
+decisive estimate or cited result, and its conclusion in the order of the
+proof. Name the main theorem in the heading of a section devoted to its proof.
+When a subsection opens a new case, specify the assertion and the hypothesis
+distinguishing that case where the reader enters it.
+Split subsections where the object or goal changes and merge units that
+interrupt the same argument. When developing research notes into a paper,
+state each principal finding with its objects, hypotheses and conclusion
+so it can be cited.
 
 The introduction should give a governing mathematical question and a clear
 hierarchy of results. Explain the familiar setting, formulate the problem,
@@ -468,6 +535,21 @@ terminology and explain what additional structure it suggests. A bare sentence
 equating several unintroduced names adds no usable information.
 
 ## 5. Expose the logic of statements and proofs
+
+Identify the claim proved by each proof environment. If the claim is missing,
+state the lemma, proposition, or example that the existing argument establishes.
+If the statement is already present and its proof is deferred, point forward
+from the statement and refer back to it in the proof heading. Choose the
+result's rank according to its role and its potential for independent use.
+Keep the argument in an explicit proof environment. If a derivation would
+require a section or subsection inside a proof, extract its auxiliary result
+and prove it before the main proof. Short labels for cases or steps can still
+mark the progress of a single argument.
+
+If “by contraposition” leaves the direction unclear, name the hypothesis and
+the conclusion in terms of the objects concerned. In a long proof with
+several labelled assertions, mark where each argument starts and reaches its
+conclusion.
 
 Explain in the preceding prose why a theorem, lemma, proposition, corollary, or
 example is being given. Do not add a descriptive caption merely to summarize or
@@ -606,6 +688,11 @@ consult the source merely to discover why it is relevant. If only a numerical
 consequence or a restricted case is needed, state that consequence rather than
 invoking a larger theory rhetorically.
 
+Label a consequence of a source theorem as a consequence and identify the
+objects to which the theorem applies. When borrowing a construction from the
+source proof, cite that proof and specify the construction and the property
+used. Attribute the original question separately from a later solution.
+
 Do not use an author's name, a broad citation, or a coined theorem name in place
 of the assertion. Attaching an author's name to an ordinary descriptive phrase
 turns it into an apparent theorem name: `Han's vanishing criterion` suggests an
@@ -660,7 +747,11 @@ because it states a true limitation, and an understandable result pointer is
 not justified when it sounds like an established theorem name or hides the
 exact assertion being used.
 
-Before declaring a revision complete, check:
+Use the following questions in the writer's reading pass over the requested
+scope. For a local revision, include affected dependencies and reading boundaries;
+do not start a separate whole-paper pass for each question. A whole-paper revision
+still covers the whole manuscript. Select commands and reruns through
+[workflow validation](workflow.md#validate-and-finish-either-mode).
 
 1. Can the abstract be understood without the introduction?
 2. Does the introduction state a governing question and a hierarchy of new
@@ -702,9 +793,9 @@ Before declaring a revision complete, check:
    without relying only on a distant Organization block or generic roadmap
    boilerplate?
 
-Compilation checks the artifact, not the reader's understanding. For an ordinary
-prose or proof-structure revision, compile the paper and inspect the log, but do
-not routinely render PDF pages. Inspect rendered pages only when there is a
+Compilation checks the artifact, not the reader's understanding. Use the build
+and log inspection already selected in the workflow; this is not an additional
+compile step. Do not routinely render PDF pages. Inspect rendered pages when there is a
 genuine visual question, such as a complicated figure, diagram, or table,
 suspected clipping or collision, an unusual page break, or another concrete
 layout problem. When such a check is justified, inspect only the affected pages.

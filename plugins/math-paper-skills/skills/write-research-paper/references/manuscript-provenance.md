@@ -97,8 +97,10 @@ informal alignment when needed for the manuscript; a Lean build alone does not
 establish that correspondence. Report finite computations within their actual
 scope and do not describe an included open or unverified dependency as proved.
 
-Run host checks required for the authorized work. In a Kicho project, run
-`check` and `build` at the manuscript root and inspect relevant artifacts.
+Run host checks required for the authorized work through the
+[workflow's validation route](workflow.md#validate-and-finish-either-mode).
+If the host's PDF-provenance wrapper already runs Kicho `check` and `build`,
+use that one invocation; do not run them again for this provenance section.
 For an available standalone native editor, use its supported compiler and
 preserve the source when compilation is unavailable. Inspect transformed or
 submission outputs before relying on them; when an operation fails, inspect

@@ -6,6 +6,12 @@ does not supply an unstated hypothesis or establish a theorem.
 
 ## State what the drawing represents
 
+When asked to draw a space, let the reader locate a point in it and trace the
+relation used in the text. In the [tree and boundary example](worked-revisions.md#draw-the-tree-and-its-boundary),
+the reader can follow the finite prefixes of one branch and identify its
+boundary point. When the author supplies a sketch, also compare the order and
+placement of panels in the rendered figure.
+
 Identify the corresponding passage, objects, and mathematical role before
 drawing. Prefer editable vector source, such as TikZ or SVG, when appropriate
 for a mathematical schematic. Keep the source with the manuscript under its
@@ -25,12 +31,20 @@ an infinite family or sum, and completeness of a function space from a property
 of its metric image. Show choices, dependencies, and logical order as stated
 in the proof. A plausible drawing cannot repair a missing mathematical step.
 
+For a family of measures supported on different fibers of a projection $p$, label the base point and its fiber. Indicate the reference measure when vertical height represents a density.
+
+In paired diagrams, keep common axes, labels and projections aligned. Explain what additional data the second panel introduces. For a one-point fiber the only probability measure on that fiber is its unit point mass.
+
+Draw choices in the order in which the proof makes them. Distinguish a fixed limiting object from its approximations. An arrow labelled as an isometry needs a domain, a codomain and the corresponding metrics.
+
 ## Respect the requested edit boundary
 
 When only illustrations are authorized, preserve theorem statements, proofs,
 and evidence statuses. Compare protected source hashes and content diffs rather
 than inferring preservation from an unchanged-looking PDF. Follow
 [protected-revision checks](manuscript-provenance.md) for the actual locks.
+
+Deleting several figures changes the printed numbers of those that follow. Identify the figures by caption and label in the revision the author used, then update references in the text and any figure list. If the proof still uses an equation illustrated by a deleted figure, direct the reader to the equation.
 
 If a theorem environment changes type during an authorized structural edit,
 retain its stable labels and paragraph identity, preserve numbering where

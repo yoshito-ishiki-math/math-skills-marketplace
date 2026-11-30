@@ -27,7 +27,7 @@ codex plugin list --marketplace yoshito-ishiki-math --json
 
 ## Included plugin
 
-`math-paper-skills` version **0.1.3** installs these three skills together:
+`math-paper-skills` version **0.2.0** installs these three skills together:
 
 | Skill | Purpose |
 | --- | --- |
@@ -68,13 +68,13 @@ updating a reproducible manuscript workflow.
 
 The bundled files come from
 [yoshito-ishiki-math/math-paper-skills](https://github.com/yoshito-ishiki-math/math-paper-skills)
-at commit `ffe72aaa250e057d55827f33b3fa13bd5451f9b2`.
+at commit `964f68bbfe6a37f200041f8eb6929ae946754759`.
 That repository is a public derivative of
 [Haruhisa Enomoto's math-paper-skills](https://github.com/haruhisa-enomoto/math-paper-skills).
 Its original MIT license, attribution, and public-release notes are retained.
 
 [UPSTREAM.json](UPSTREAM.json) records the source revision, original Git blob
-identities, and SHA-256 hashes. All 35 imported files are preserved byte for byte.
+identities, and SHA-256 hashes. All 39 imported files are preserved byte for byte.
 The plugin manifest and icon are additions. Marketplace packaging is licensed
 under the root [MIT license](LICENSE); imported files retain their
 [source license](plugins/math-paper-skills/LICENSE).

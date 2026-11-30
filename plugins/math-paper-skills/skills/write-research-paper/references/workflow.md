@@ -143,7 +143,19 @@ machinery. Record the exact revision and audit scope. This contaminated
 writer-side pass is not independent reading evidence. Never label it forward
 reading, forward-blind reading, or a cold review.
 
-Make a separate boundary pass from top to bottom. First check the structural
+When the author chooses one of two proofs prepared for comparison, trace the
+chosen proof back to its definitions and lemmas. Revise the sketch, section
+order and references accordingly. If asked to try the same method in the
+preliminaries, identify which conclusions it reaches and retain the arguments
+still needed for the others. To incorporate an alternative proof or a
+formalization, locate the shorter inference, weaker hypothesis or reusable
+lemma, then revise the corresponding statement and its uses.
+
+When removing a proof method, trace its lemmas, terminology and citations through the introduction, later proofs, figures and notation list. Preserve uses of the same symbol that support a different argument.
+
+Include section boundaries in that same reading pass, from top to bottom within
+the requested scope. For a local edit, revisit only boundaries whose opening,
+preceding passage, or mathematical dependency changed. First check the structural
 invariant: every numbered section and subsection, including appendices, begins
 with ordinary prose before any formal environment, display, list, or nested
 heading. Then retain the job of the preceding passage and read the heading
@@ -164,6 +176,16 @@ mathematical subject, predicate, status, and referent. A true limitation or
 understandable purpose does not by itself earn space, and a reader's ability to
 guess which theorem or assertion was intended does not make the wording
 precise.
+
+### Bilingual revisions and Kicho redlines
+
+Identify the last matching revisions and the language the author wants revised next. For a simultaneous revision, align definitions, hypotheses, quantifiers, and proof dependencies in both texts. When one language is to be settled first, record its changes in the existing translation notes. For a full synchronization from an adopted manuscript, preserve a recoverable copy of the target with its older redlines. Follow the source decisions about both retained and withdrawn material. Match proofs and cross-references by existing paragraph IDs or labels, including lettering in figures, the notation list, and citation locators. Corresponding passages can have different printed page numbers.
+
+Use Kicho's built-in proofread facility for requested redlines and edit clean text directly when requested. For “accept the rest,” first resolve the named exceptions in that revision. Keeping OLD in a replacement, withdrawing an addition, retaining a passage marked for deletion, combining the two wordings, and deferring a passage give different texts. Apply the exceptions also to dependent wording in proofs, figures, and notation lists. Keep deferred passages identifiable. An instruction to accept emphasis alone covers a change whose wording is identical once the emphasis markup is removed. Treat a new term or hypothesis in the same span as a substantive change. When the author has authorized further edits to pending proposals, revise the proposed text while retaining its pending status.
+
+For a request to revise and then audit the same marked manuscript twice, make the requested revisions first and freeze the manuscript with the outstanding redlines visible. A reading copy that renders the proposals does not record acceptance. One pass can follow results forward to their uses and another can trace the main theorem back to its hypotheses and boundary cases. An instruction to disregard redline overflow concerns the proofing display. Report any actual loss of a formula or figure in the reading copy. Tie an abstract word limit, contents page, page break, or subsequent withdrawal to the revision for which the author specified it.
+
+If the author asks another project's chat to publish the two versions, send that chat the locations of the exact files, their languages, and their revision date. Report delivery of the request when it is sent and publication once the public copies are verified.
 
 ## Heavyweight mode: independent review
 
@@ -318,6 +340,36 @@ replace it.
 
 ## Validate and finish either mode
 
+### Select checks once for the completed edit
+
+Group related repairs before validating. Select checks by the changed inputs
+and their consumers, not by the number of edited sentences. The standards in
+the paper-writing guide are questions for the same writer-side reading pass;
+do not reread the whole paper separately for each checklist or reference file.
+A whole-paper request still requires whole-paper coverage.
+
+| Change | Required focus, in addition to applicable host checks |
+|---|---|
+| Local wording or an exact correction | Changed passage and necessary surrounding context; one incremental build if TeX changed |
+| Definition, hypothesis, notation, or proof | Changed argument and downstream uses of the changed content; applicable proof checks; one incremental build |
+| Citation, label, or input path | The reference and its uses, relevant bibliography/source checks, and the final build diagnostics |
+| Section order, abstract, or introduction | Affected reading paths and section boundaries; whole-paper reading when that is the requested scope |
+| Class, macro, engine, figure, table, or layout | All outputs affected by that shared input; inspect pages with a concrete visual question |
+| Records or workflow documentation only | Relevant record/link/tool checks; no TeX build when manuscript build inputs did not change |
+
+Use [running manuscript checks](validation.md) to select one command route.
+
+Reuse a completed check only while its checked inputs, dependencies, rules,
+tool/options, and relevant outputs still match. Use existing snapshots or the
+known unchanged state of this editing pass; do not build a new cache or ledger
+for a small edit. Modification time or an old PASS alone is insufficient. A
+changed dependency invalidates affected results, and uncertain input coverage
+requires the affected check again. Preserve failed results and review provenance;
+never refresh fingerprints merely to make a past verdict current.
+
+After a repair, recheck affected inputs and consumers. Stop once the requested
+scope and applicable gates are satisfied.
+
 ### Adjudicate host-project diagnostics
 
 After applying the accepted revision and before freezing it for independent
@@ -338,17 +390,17 @@ properly introduced.
 Never change a token merely to make a warning disappear. A justified technical
 term may remain flagged. The diagnostic gate is satisfied when the required
 scope has been checked against the exact revision and every warning has been
-inspected and adjudicated, not when the report is empty. Rerun the diagnostic
-after any accepted wording change so that the recorded report matches the
-revision being frozen. Keep writer-side diagnostic reports from isolated
-readers.
+inspected and adjudicated, not when the report is empty. Batch accepted wording
+changes, then rerun affected diagnostics once against the revision being frozen.
+Reuse adjudication of an unchanged warning only if its passage, dependencies,
+and applicable rules are unchanged. Keep writer-side diagnostic reports from
+isolated readers.
 
 ### Regress, validate, and finish
 
 For an ordinary direct route, check changed regions and their affected
 context, references, terminology, notation, and promised scope. Run compilation
-and host checks applicable to the change. Batch independent checks; repeat
-affected checks only after a further edit, failure, or unresolved concern.
+and host checks selected above.
 This proportional writer regression is the default completion invariant.
 
 Use a fresh delta reader only when the owner explicitly delegates that
@@ -379,7 +431,10 @@ validation and do not mislabel writer-side checking as independent evidence.
 
 A completed writing task is tied to one exact revision. For a direct route,
 require current owner locks, completed requested edits, proportional writer
-regression, compilation, artifact inspection, and host-project gates. When an
+regression and the applicable compilation, artifact inspection, and host-project
+gates selected above. Artifact inspection means checking build diagnostics and
+output availability; rendered pages are needed for concrete visual questions,
+as specified in the paper-writing guide. When an
 independent review was run, additionally require complete adjudication of its
 in-scope findings and preserve its literal verdict. A source `FAIL` never
 becomes a source `PASS` through writer-side repair.

@@ -16,6 +16,8 @@
 
 執筆用と読者用は共通の説明基準を相対パスで参照するため、**2つを一緒に導入し、リポジトリ内の配置を保ってください。** 説明のレビュー、証明の正しさ、原稿のビルド成功は別の確認です。
 
+公開版 **v0.2.0** に、[六つの改稿例](skills/write-research-paper/references/worked-revisions.md)、[入力とともに変わる対象の記述](skills/write-research-paper/references/parameter-dependent-constructions.md)、[赤字の部分採用と対訳稿の同期手順](skills/write-research-paper/references/workflow.md#bilingual-revisions-and-kicho-redlines)を追加しました。[語彙索引](skills/write-research-paper/references/corpus-method.md)は、資料ファイルを直接指定する方法と、利用者が指定したプロファイルを読む方法のどちらでも作成できます。
+
 ## marketplaceから導入する（Codex）
 
 [Yoshito Ishiki Math marketplace](https://github.com/yoshito-ishiki-math/math-skills-marketplace)

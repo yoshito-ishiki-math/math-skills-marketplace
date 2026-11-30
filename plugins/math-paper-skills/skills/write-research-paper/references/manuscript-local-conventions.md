@@ -52,3 +52,7 @@ omitting another mathematical step.
 This public guide contains general reconciliation rules and illustrative
 conventions. Actual manuscript identities, local notation inventories, and
 individual owner decisions belong in the host's private overlay.
+
+## Metric spaces, families, and points
+
+Write $(X,d)$ when a choice of metric matters. At a fixed index $i$, two arbitrary points of $X_i$ may be denoted by $x$ and $y$. Write $x_i$ when the point has actually been chosen as a function of $i$. In a subsequence, use the same index map for all dependent points, measures and functions. Check the definitions of local macros before substituting a product or a ball. The underlying Cartesian product and a metric on that product have different types.

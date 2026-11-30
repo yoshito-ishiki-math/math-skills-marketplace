@@ -22,6 +22,8 @@ loads that standard through a sibling-relative link while remaining isolated
 from the writer workflow and project state. Install the two skills together and
 keep their directory layout unchanged.
 
+Version **0.2.0** includes [six worked revisions](skills/write-research-paper/references/worked-revisions.md), a [guide to parameter-dependent constructions](skills/write-research-paper/references/parameter-dependent-constructions.md), and [selective redline acceptance and bilingual synchronization](skills/write-research-paper/references/workflow.md#bilingual-revisions-and-kicho-redlines). The [optional vocabulary builder](skills/write-research-paper/references/corpus-method.md) accepts either explicitly supplied files or a designated private profile.
+
 ## Install through the Codex marketplace
 
 The [Yoshito Ishiki Math marketplace](https://github.com/yoshito-ishiki-math/math-skills-marketplace)

@@ -27,7 +27,7 @@ codex plugin list --marketplace yoshito-ishiki-math --json
 
 ## 収録内容
 
-プラグイン `math-paper-skills` **0.1.3** に、次の3スキルを同梱しています。
+プラグイン `math-paper-skills` **0.2.0** に、次の3スキルを同梱しています。
 
 | スキル | 用途 |
 | --- | --- |
@@ -66,12 +66,12 @@ codex plugin add math-paper-skills@yoshito-ishiki-math
 ## 出典と配布範囲
 
 取得元は [yoshito-ishiki-math/math-paper-skills](https://github.com/yoshito-ishiki-math/math-paper-skills)
-のコミット `ffe72aaa250e057d55827f33b3fa13bd5451f9b2` です。
+のコミット `964f68bbfe6a37f200041f8eb6929ae946754759` です。
 同リポジトリは [Haruhisa Enomoto の math-paper-skills](https://github.com/haruhisa-enomoto/math-paper-skills)
 を基礎としています。元の MIT ライセンスと出典表示を保持しています。
 
 [UPSTREAM.json](UPSTREAM.json) に取得コミット、Git blob の識別子、SHA-256 を記録し、
-公開済みの35ファイルを無改変で同梱しています。プラグインの定義とアイコンを追加しました。
+公開済みの39ファイルを無改変で同梱しています。プラグインの定義とアイコンを追加しました。
 この配布構成にはルートの [MIT ライセンス](LICENSE)、取得元のファイルには
 [元のライセンス](plugins/math-paper-skills/LICENSE) が適用されます。
 

@@ -20,6 +20,17 @@ python3 scripts/build_lexicon.py --manifest /private/corpus/manifest.json --choi
 python3 scripts/lookup_lexicon.py --references /private/corpus/output --word obtain
 ```
 
+A private profile directory can hold the same manifest at
+`references/style-corpus.json` and choices at `references/lexicon-choices.json`.
+Set `source_root_hint` in that manifest to the absolute path of the source
+directory. An optional `publication_root_hint` also protects a publication
+directory from use as the output. The two invocations produce identical files
+for identical inputs.
+
+```sh
+python3 scripts/build_lexicon.py --skill /private/corpus/profile --output /private/corpus/output
+```
+
 Run from this skill directory or use an absolute script path. Source hashes are
 checked before reading; paths must stay within the designated source root.
 Output must be outside that root. Extraction is heuristic: TeX macros are not

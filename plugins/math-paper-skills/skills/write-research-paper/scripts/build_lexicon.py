@@ -5,19 +5,39 @@ from pathlib import Path
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument('--manifest',type=Path,required=True)
-    ap.add_argument('--choices',type=Path,required=True)
-    ap.add_argument('--root',type=Path,required=True)
-    ap.add_argument('--output',type=Path,required=True)
-    a=ap.parse_args()
-    spec=importlib.util.spec_from_file_location('style_corpus',Path(__file__).with_name('style_corpus.py'))
-    mod=importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
-    manifest=json.loads(a.manifest.read_text())
-    choices=json.loads(a.choices.read_text())
-    root=a.root; inventory={}; texts=[]
-    for protected in (root,):
+    ap.add_argument('--skill', type=Path, default=Path(__file__).resolve().parents[1],
+                    help='Profile directory with references/style-corpus.json and lexicon-choices.json')
+    ap.add_argument('--manifest', type=Path, help='Manifest for a separately supplied corpus')
+    ap.add_argument('--choices', type=Path, help='Vocabulary choices for that corpus')
+    ap.add_argument('--root', type=Path, help='Read-only TeX source directory')
+    ap.add_argument('--output', type=Path, required=True)
+    a = ap.parse_args()
+    inputs = (a.manifest, a.choices, a.root)
+    if any(inputs) and not all(inputs):
+        ap.error('--manifest, --choices and --root must be supplied together')
+    refs = a.skill / 'references'
+    manifest_path = a.manifest or refs / 'style-corpus.json'
+    choices_path = a.choices or refs / 'lexicon-choices.json'
+    if not manifest_path.is_file() or not choices_path.is_file():
+        ap.error('Supply --manifest, --choices and --root or a --skill profile with both input files')
+    manifest = json.loads(manifest_path.read_text())
+    choices = json.loads(choices_path.read_text())
+    if a.root is None and not manifest.get('source_root_hint'):
+        ap.error('Profile manifest requires source_root_hint')
+    root = a.root or Path(manifest['source_root_hint'])
+    protected_roots = [root]
+    if manifest.get('publication_root_hint'):
+        protected_roots.append(Path(manifest['publication_root_hint']))
+    for protected in protected_roots:
         if a.output.resolve().is_relative_to(protected.resolve()):
-            ap.error('Output must be outside source roots')
+            ap.error('Output must be outside source and publication roots')
+
+    spec = importlib.util.spec_from_file_location('style_corpus', Path(__file__).with_name('style_corpus.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    inventory = {}
+    texts = []
+
     for rec in manifest['records']:
         if rec['role'] not in ('primary','historical'): continue
         raw=mod.read_record(root,rec); plain=mod.prose(raw)
@@ -57,7 +77,7 @@ def main():
         if not support or not ev: raise ValueError('No primary evidence: '+target)
         entries.append(dict(id=f'L{i:02}',search_terms=trigger,target=target,role=role,condition=condition,primary_works=support,examples=ev))
     a.output.mkdir(parents=True,exist_ok=True)
-    meta={'schema':1,'extraction':'Heuristic English surface forms, lowercase; TeX macros not expanded; no lemmatization; formula/preamble/bibliography masking from style_corpus.py. Not an approved vocabulary whitelist.', 'primary_works':len(primary),'historical_sources':len(texts)-len(primary), 'primary_tokens':sum(x['primary_occurrences'] for x in inventory.values()), 'primary_surface_forms':sum(bool(x['primary_occurrences']) for x in inventory.values()), 'manifest_sha256':hashlib.sha256(a.manifest.read_bytes()).hexdigest()}
+    meta={'schema':1,'extraction':'Heuristic English surface forms, lowercase; TeX macros not expanded; no lemmatization; formula/preamble/bibliography masking from style_corpus.py. Not an approved vocabulary whitelist.', 'primary_works':len(primary),'historical_sources':len(texts)-len(primary), 'primary_tokens':sum(x['primary_occurrences'] for x in inventory.values()), 'primary_surface_forms':sum(bool(x['primary_occurrences']) for x in inventory.values()), 'manifest_sha256':hashlib.sha256(manifest_path.read_bytes()).hexdigest()}
     (a.output/'vocabulary-index.json').write_text(json.dumps({'metadata':meta,'words':dict(sorted(inventory.items()))},ensure_ascii=False,indent=2)+'\n')
     (a.output/'contextual-lexicon.json').write_text(json.dumps({'metadata':meta,'candidate_status':'Editor-proposed alternatives, not observed revision pairs; search terms are not asserted absent or forbidden. Targets are corpus-attested.', 'entries':entries},ensure_ascii=False,indent=2)+'\n')
     md=['# Contextual vocabulary evidence', '',

@@ -16,6 +16,8 @@ private development commits and branches were not imported.
 - Kicho paragraph-ID usage conventions and private corpus retrieval/indexing scripts.
 - A neutral author-profile entry point in place of personal style instructions.
 
+Version 0.2.0 adds independently written mathematical examples, parameter-dependent constructions, selective acceptance of revisions, bilingual synchronization, and both input modes of the optional vocabulary builder. The regression fixture compares all three generated files byte for byte.
+
 ## Excluded material
 
 Identifying author-profile details, manuscript corpora and quotations, derived vocabulary

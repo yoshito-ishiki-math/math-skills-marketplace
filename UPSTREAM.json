@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/yoshito-ishiki-math/math-paper-skills",
-  "revision": "ffe72aaa250e057d55827f33b3fa13bd5451f9b2",
+  "revision": "964f68bbfe6a37f200041f8eb6929ae946754759",
   "plugin": "math-paper-skills",
-  "plugin_version": "0.1.3",
+  "plugin_version": "0.2.0",
   "files": [
     {
       "path": ".gitignore",
@@ -18,27 +18,27 @@
     },
     {
       "path": "PUBLIC-RELEASE.md",
-      "git_blob_sha1": "146faacc613bf229db00c7705d8991d0cb2c9f06",
-      "size": 3177,
-      "sha256": "5d1cf89f1bdad644674c9ca785a3622832fb9bb79784e21f30a3da42a99dcb81"
+      "git_blob_sha1": "dd7ed989df3f4bd77357de39a8f19eed2b0c89b8",
+      "size": 3469,
+      "sha256": "eed8af767aacd21c766e5a43613e0e170bdd127261c8b17311c816b123d062a4"
     },
     {
       "path": "README.ja.md",
-      "git_blob_sha1": "c422b5b6ee127b00fea11361e379a0b10ccf1d2e",
-      "size": 11524,
-      "sha256": "42c30b403b3b700933eaeedb8b26344f697692e70dd0200103bb911906a93409"
+      "git_blob_sha1": "b49e2dad41ccd30b8ee0e200dcf08cf925d25a72",
+      "size": 12149,
+      "sha256": "ac40f1e40659181c525bd01a493e3ddeabbdb160072224fded39c54314aaafb9"
     },
     {
       "path": "README.md",
-      "git_blob_sha1": "daed52a9a3c345fb5a03dd6f4b3d108fd4d965d1",
-      "size": 7111,
-      "sha256": "836da5de4858f711223faa593f463d9975a28a213ba9a2d8e7ae2379e5b25ba5"
+      "git_blob_sha1": "26e5f313e1c80c8a84c54d29adbb4bd00327e58f",
+      "size": 7670,
+      "sha256": "86576d6f6e7ccc56ef846901fc25bb2451b448850686cd7eb09b8d7957f9d816"
     },
     {
       "path": "examples/author-style.md",
-      "git_blob_sha1": "d50babcd46c833e38df183f2079af046393ebc6f",
-      "size": 26255,
-      "sha256": "be566e78b59c7ed830883ce5a5afa880b2e6a1de29dfb1da6c04bf5d0f474cd9"
+      "git_blob_sha1": "e2baba61833332e4012e25bdac32aac1dda6459f",
+      "size": 26574,
+      "sha256": "851fc64e5158381426d8fa1adb593ee4f39b5bb8253730ae31268332d7f83b4f"
     },
     {
       "path": "skills/latex-paragraph-ids/SKILL.md",
@@ -84,9 +84,9 @@
     },
     {
       "path": "skills/write-research-paper/SKILL.md",
-      "git_blob_sha1": "b925a44c9bb3d265f5d57794372328801e40ade6",
-      "size": 5968,
-      "sha256": "c2e2d346918266df271485d52e1a52a99bd0638a8fd7ef904ac72098472275f2"
+      "git_blob_sha1": "001faec74c60954221a5c031a8bf3fc613f2e237",
+      "size": 8574,
+      "sha256": "dcd4f8ba4b66a3b2d6be308397520b98bfa212fd4b76274d387b6e5318728052"
     },
     {
       "path": "skills/write-research-paper/agents/openai.yaml",
@@ -144,57 +144,81 @@
     },
     {
       "path": "skills/write-research-paper/references/challenging-exposition-audit.md",
-      "git_blob_sha1": "653d80147f4c94e47ddd670283820c04a3822676",
-      "size": 4045,
-      "sha256": "fedbbfdaf501123292f8011b406bcb1dc6f6f362286cc49e040f6949e18fb357"
+      "git_blob_sha1": "8b6e0f59695a00210af52e6ce8d77d1809fc01d4",
+      "size": 4481,
+      "sha256": "e6cfbcecfca5166285e9524edd9de712f42f7fe5bdd7215960e8d4184cc2684c"
     },
     {
       "path": "skills/write-research-paper/references/corpus-method.md",
-      "git_blob_sha1": "c00b2183aa28782e9f8456b61e8c7d746a9de28a",
-      "size": 1811,
-      "sha256": "66aeb8a2d5ec2c377e7a0bc60c8fc9f3847a64ddca91623e821f262e04cc62b3"
+      "git_blob_sha1": "b3d3faa88d328b33b129b4e1a47c6e9cca44e329",
+      "size": 2309,
+      "sha256": "f3874bc3b9128b93c8fd1b77723922334ad6997ea9ebd1f25b065b8f938e5cf0"
     },
     {
       "path": "skills/write-research-paper/references/manuscript-local-conventions.md",
-      "git_blob_sha1": "993926d097c066f219c12665bf256c865e874a01",
-      "size": 2976,
-      "sha256": "7da9996be3a0bedac14afda50b58a1706f529f4332ad76edeac20d324dae801e"
+      "git_blob_sha1": "e718c8cbdaa856a37264b429e36e0998874d9009",
+      "size": 3475,
+      "sha256": "708e785e2ef5974c8c8a6437981e11937fd1a1d0d02115d33e725af9b178460f"
     },
     {
       "path": "skills/write-research-paper/references/manuscript-provenance.md",
-      "git_blob_sha1": "0a3e525689fdd7e6f5fd3a9dc0776f3d68121e04",
-      "size": 6649,
-      "sha256": "ee5cf9e936bf91634831117a4252f84566182002cd97e2f07eb9a2c575f5b086"
+      "git_blob_sha1": "30a5a42075aa59d7a1f977f5b309fe171c226c59",
+      "size": 6790,
+      "sha256": "0756431f52c73410dfe28c13941961081181bebed22adb38fe2e256efff1fd3d"
     },
     {
       "path": "skills/write-research-paper/references/mathematical-figures.md",
-      "git_blob_sha1": "d3e9410fe771a1a5846e5da793ced239943b02f2",
-      "size": 3109,
-      "sha256": "e8090cbfe9baf2bd9848c751797a724c7525710a878cb517a40323c793320fc8"
+      "git_blob_sha1": "c6d9862e31ac7f11467276f566986c95da0b00af",
+      "size": 4424,
+      "sha256": "1658a903e89200f4602849e4de8bb71a88e8908a99cf8cbf0f2b133cfd364f81"
     },
     {
       "path": "skills/write-research-paper/references/owner-proof-decisions.md",
-      "git_blob_sha1": "469313e244fb0bd0ffca639b5f156a2ea09f9360",
-      "size": 10166,
-      "sha256": "8fbe6ff419626e4d687aa1b0856c734e5ea98777baef11b82736ed9d92ad9b26"
+      "git_blob_sha1": "5064d2566bd6f682145828dd9a2f542126d1392f",
+      "size": 10645,
+      "sha256": "e053a077e5238dff2e374b210922d72a1f62c1fe1fa54d1b773261d5494e7d00"
     },
     {
       "path": "skills/write-research-paper/references/paper-writing.md",
-      "git_blob_sha1": "497713ee4c616c3e94c2e345e6c9b0494af322e8",
-      "size": 31822,
-      "sha256": "0bbdabe133b7ff61fcd11cee64eeb4e92e6f723b7936fe9eb713f827faef7c60"
+      "git_blob_sha1": "fa6e1acc28fb0205ee1e9cf16380cc8cf8c4b664",
+      "size": 39680,
+      "sha256": "41205e732cbe2cfb2352fdd904b9e2ddeb27afeabbf05e4febe9950584072541"
+    },
+    {
+      "path": "skills/write-research-paper/references/parameter-dependent-constructions.md",
+      "git_blob_sha1": "2a32eec313d2014113165e683102719d5c16212e",
+      "size": 1988,
+      "sha256": "5df7586420767c57542a81dddffbacfa626f46a03c08b922057e7e438e60efda"
+    },
+    {
+      "path": "skills/write-research-paper/references/validation.md",
+      "git_blob_sha1": "feeb95df8dd8f457d360a04d00fa5ca15d0eafb9",
+      "size": 965,
+      "sha256": "6ff8729d97107056d9cdbe0a0511f3c28ba6eb3c000fac2f0dd4343ba34b60a0"
+    },
+    {
+      "path": "skills/write-research-paper/references/worked-revisions.md",
+      "git_blob_sha1": "c392946aa800990abf198f57336a80696f7dfb21",
+      "size": 2465,
+      "sha256": "b31ef10528ff8d210a46cfc4cd49b2b6dbf6c1808ebc38016e07171dc69b29b9"
     },
     {
       "path": "skills/write-research-paper/references/workflow.md",
-      "git_blob_sha1": "9973b12b8dca7bfe8759ea326368217c76d16e65",
-      "size": 21081,
-      "sha256": "ccf015a33461c1c8b5a2ce5e20aa5428c33e60d3f6dfff564dd4cd3f6d18acd6"
+      "git_blob_sha1": "8d594ad924cb391fa52dd68a77c3f011f1bc70b3",
+      "size": 26690,
+      "sha256": "08fecc0d93839a8415a4c07f14b8d52de485b36b6ec5f1b3dfc5e99a40efa88e"
+    },
+    {
+      "path": "skills/write-research-paper/review-scope.yaml",
+      "git_blob_sha1": "06f8e67949b96eb1852eaaed8e7fcef4b3e77a7b",
+      "size": 121,
+      "sha256": "58369cbf456ab3926d688e40f2f9fb9c45c4c474b6aeeb59ad00188c07c268a9"
     },
     {
       "path": "skills/write-research-paper/scripts/build_lexicon.py",
-      "git_blob_sha1": "1d3022126e266ae4fa08d8c0e2520243e44dd3dc",
-      "size": 5594,
-      "sha256": "e5899b170e7c97c0b9dd8f9634a70cd7673a5bca9523b3dc976d89ad8f205a52"
+      "git_blob_sha1": "66b3a2268bea46671332686cbcfb2809732ec21d",
+      "size": 6744,
+      "sha256": "2514836a73fd1cc2995a9f77fd71bc64c0badf2023970c9cfe08b7789f6c7303"
     },
     {
       "path": "skills/write-research-paper/scripts/lookup_lexicon.py",
@@ -210,9 +234,9 @@
     },
     {
       "path": "tests/test_portable_tools.py",
-      "git_blob_sha1": "f56f02ef0c17e23500e97da06b3df94d44755991",
-      "size": 3279,
-      "sha256": "b3ab750c177ccf26db5b356483ecc66549f7eacd1bacc8de8eb680c7f9afd634"
+      "git_blob_sha1": "89430a3e235337627ceee03e5aa867e11cae49c4",
+      "size": 4388,
+      "sha256": "91619d875f65a1bb10d324f3d353457d3f1d4a8b7c7a46012f6d131a8a14be35"
     }
   ]
 }
