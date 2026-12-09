@@ -10,20 +10,12 @@ scope, authorial voice, and explicit decisions. Ordinary work stays with one
 writer. Review evidence, edit authority, mathematical correctness, and build
 health remain separate.
 
-Give each numbered result one independently citable conclusion and explicitly connect each additional hypothesis to its conclusion. See [One conclusion per numbered result](references/paper-writing.md#one-conclusion-per-numbered-result).
-When shortening proofs, consult the designated sources for a result that directly supplies the claim. Cite it at the statement and retain any argument needed to apply it. See [Citing prior work](references/paper-writing.md#citing-prior-work).
-When a proof takes an intersection, restricts or composes maps, or passes to a limit, write the operation in notation where it occurs. Name its inputs and result, then explain what justifies the step and what follows. See [Writing the operation in symbols](references/paper-writing.md#writing-the-operation-in-symbols).
+## Separate drafting from compliance
 
-Specify the metric when introducing a metric space. For families, point pairs and subsequences, consult the [metric-space and index conventions](references/manuscript-local-conventions.md#metric-spaces-families-and-points).
-Put each term in `\emph{...}` where it is defined, both in numbered definitions and in running prose. See [Formal definitions and constructions](references/paper-writing.md#formal-definitions-and-constructions).
-
-## Natural numbers, sequence indices, and decay scales
-
-State the indexing convention before using it. For a manuscript that adopts
-zero-based indices, use `\Z_{\ge 0}` for the index set and check the initial
-term, recurrence and summation range. A scale such as $2^{-n}$ works at zero
-and can replace $1/n$ when the proof permits it. Follow the manuscript's
-chosen convention throughout.
+1. Open [mandatory rules](references/mandatory-rules.md) first. Use the routing below to read the current sources. List the applicable rules, paper-specific decisions and target passages in working notes.
+2. Establish the mathematical scope and dependencies, then draft within the authorization. The draft still needs checking.
+3. After drafting, reopen this entrypoint, mandatory rules and applicable reference sections. As the same writer, run [check-research-paper-compliance](../check-research-paper-compliance/SKILL.md). Inspect structure, proofs, voice, notation, citations and typesetting separately. Complete repairs and regression in the same request. For a precise local correction, limit checks to applicable rules and affected passages.
+4. In a compatible harness use the [check commands](references/validation.md). Account for coverage, evidence, exceptions and outstanding issues. A check-only request permits diagnosis alone.
 
 ## Establish scope and load the relevant guidance
 
@@ -36,8 +28,7 @@ Continue independent in-scope work while that decision is pending.
 - Read the host instructions and the paper's current records and local overlay.
 - Before substantive manuscript drafting, revision, or exposition review, read
   the complete [author profile](references/author-style.md) and
-  [paper-writing guide](references/paper-writing.md). Reuse them within the
-  session unless they change. An exact mechanical correction needs the local
+  [paper-writing guide](references/paper-writing.md). Reuse unchanged copies during drafting. An exact mechanical correction needs the local
   context and applicable rules, not an unrelated whole-paper review.
 - When a passage is unclear, identify the object or inference a reader cannot
   recover. Consult the [six worked revisions](references/worked-revisions.md)
@@ -116,9 +107,8 @@ to account for its findings without changing its literal verdict.
 Carry the authorized work through necessary repairs and the host's applicable
 checks. Use [validation and finish](references/workflow.md#validate-and-finish-either-mode)
 for coverage and completion criteria, and [running checks](references/validation.md)
-for the project's available checks. The
-writing standards define what to inspect; they do not require separate repeated
-passes over the same unchanged text.
+for the project's available checks. Keep evidence for the separate reading passes.
+Batch builds across them.
 
 Report the delivered scope, actual validation and its limits, any remaining
 owner dependency, and the relevant working-tree state. Preserve evidence

@@ -18,6 +18,8 @@ private development commits and branches were not imported.
 
 Version 0.2.0 adds independently written mathematical examples, parameter-dependent constructions, selective acceptance of revisions, bilingual synchronization, and both input modes of the optional vocabulary builder. The regression fixture compares all three generated files byte for byte.
 
+Version 0.3.0 separates the writer’s checklist and post-draft verification from the independent reader. The checklist is portable and preserves the choice of profile.
+
 ## Excluded material
 
 Identifying author-profile details, manuscript corpora and quotations, derived vocabulary
@@ -52,7 +54,7 @@ services require their own project-specific setup and validation.
 ## Release checks
 
 3 synthetic corpus/link tests passed after paragraph-ID runtime tests moved to Kicho.
-All three skill packages passed the skill validator.
+All four skill packages passed the skill validator.
 The release file scan found no configured personal identifiers, local home paths,
 private-key blocks, or recognized access-token patterns. This scan is bounded
 by its patterns; it is not a guarantee about arbitrary future additions.

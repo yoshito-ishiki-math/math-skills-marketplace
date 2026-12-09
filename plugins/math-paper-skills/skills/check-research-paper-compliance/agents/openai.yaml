@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Research Paper Compliance"
+  short_description: "Check English math writing rules and verify repairs"
+  default_prompt: "Use $check-research-paper-compliance to report writing-rule issues and evidence without changing the manuscript."

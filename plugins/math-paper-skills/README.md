@@ -7,27 +7,30 @@ The original MIT license and attribution are retained. The added workflows are
 portable extracts; private research records, identifying author-profile details, source corpora,
 and private development history are not included. See [PUBLIC-RELEASE.md](PUBLIC-RELEASE.md).
 
-Paired, portable agent skills for owner-directed mathematics-paper writing
+Portable agent skills for owner-directed mathematics-paper writing
 and independent exposition review:
 
 - `write-research-paper` drafts and revises a live LaTeX manuscript, supervises
   independent review, adjudicates findings, and carries accepted edits through
   regression and host-project validation.
+- [`check-research-paper-compliance`](skills/check-research-paper-compliance/SKILL.md) checks each rule and traces repairs to affected uses in the writer’s context.
 - `read-research-paper` performs an isolated continuous first reading,
   skeptical editorial review, or bounded delta regression of a frozen
   manuscript without editing it.
 
 The writer owns the shared mathematical-paper exposition standard. The reader
 loads that standard through a sibling-relative link while remaining isolated
-from the writer workflow and project state. Install the two skills together and
+from the writer workflow and project state. Install the three writing and review skills together and
 keep their directory layout unchanged.
+
+Version **0.3.0** separates drafting from [rule-by-rule checks](skills/write-research-paper/references/mandatory-rules.md). Use `$check-research-paper-compliance` for a read-only check. The optional author profile remains opt-in.
 
 Version **0.2.0** includes [six worked revisions](skills/write-research-paper/references/worked-revisions.md), a [guide to parameter-dependent constructions](skills/write-research-paper/references/parameter-dependent-constructions.md), and [selective redline acceptance and bilingual synchronization](skills/write-research-paper/references/workflow.md#bilingual-revisions-and-kicho-redlines). The [optional vocabulary builder](skills/write-research-paper/references/corpus-method.md) accepts either explicitly supplied files or a designated private profile.
 
 ## Install through the Codex marketplace
 
 The [Yoshito Ishiki Math marketplace](https://github.com/yoshito-ishiki-math/math-skills-marketplace)
-installs the writing, independent-review, and paragraph-ID skills together as
+installs the writing, compliance, independent-review, and paragraph-ID skills together as
 the **Math Paper Skills** plugin. With a Codex CLI that supports `codex plugin`, run:
 
 ```sh
@@ -42,7 +45,7 @@ for details. Paragraph-ID workflows use the external Kicho tools described below
 
 ## Manual installation for supported agents
 
-Clone this repository once at a stable path. Then link both skill directories
+Clone this repository once at a stable path. Then link the three writing and review skill directories
 into each agent's user skill directory. Codex and other hosts using the common
 agent-skills location read `~/.agents/skills`:
 
@@ -50,6 +53,8 @@ agent-skills location read `~/.agents/skills`:
 mkdir -p "$HOME/.agents/skills"
 ln -sfn /absolute/path/to/math-paper-skills/skills/write-research-paper \
   "$HOME/.agents/skills/write-research-paper"
+ln -sfn /absolute/path/to/math-paper-skills/skills/check-research-paper-compliance \
+  "$HOME/.agents/skills/check-research-paper-compliance"
 ln -sfn /absolute/path/to/math-paper-skills/skills/read-research-paper \
   "$HOME/.agents/skills/read-research-paper"
 ```
@@ -60,6 +65,8 @@ Claude Code reads `~/.claude/skills`:
 mkdir -p "$HOME/.claude/skills"
 ln -sfn /absolute/path/to/math-paper-skills/skills/write-research-paper \
   "$HOME/.claude/skills/write-research-paper"
+ln -sfn /absolute/path/to/math-paper-skills/skills/check-research-paper-compliance \
+  "$HOME/.claude/skills/check-research-paper-compliance"
 ln -sfn /absolute/path/to/math-paper-skills/skills/read-research-paper \
   "$HOME/.claude/skills/read-research-paper"
 ```
@@ -67,8 +74,8 @@ ln -sfn /absolute/path/to/math-paper-skills/skills/read-research-paper \
 Both hosts follow symlinked skill directories. A single checkout therefore
 remains the source used by every workspace and agent. For another host that
 supports `SKILL.md` packages but uses a different discovery directory, create
-the same two directory symlinks there; do not copy or fork the skill bodies.
-Keep the two packages together because the reader loads the writer's portable
+the same three directory symlinks there; do not copy or fork the skill bodies.
+Keep the three packages together because the reader loads the writer's portable
 paper-writing guide by a sibling-relative link.
 
 Invocation syntax is host-specific. In Codex, use `$write-research-paper` or
@@ -80,7 +87,7 @@ not appear immediately.
 ## Optional paragraph IDs and private corpus tools
 
 This distribution also includes `skills/latex-paragraph-ids`. Link that directory
-alongside the paired skills when using paragraph IDs. It records editing and
+alongside the writing and review skills when using paragraph IDs. It records editing and
 submission conventions and routes to [Kicho](https://github.com/yoshito-ishiki-math/kicho),
 which owns the LaTeX package, ID tools, and submission cleanup. No package or
 runtime helper is bundled in this skill. Use `kicho help paraids` and
@@ -127,6 +134,8 @@ resources. A host project may add local authorship rules, manuscript state,
 compilation gates, vocabulary diagnostics, and publication conventions through
 its own instructions or paper-writing overlay.
 
+For [the public research harness](https://github.com/yoshito-ishiki-math/math-research-harness-public), see its [writer check instructions](https://github.com/yoshito-ishiki-math/math-research-harness-public/blob/main/docs/WRITING-COMPLIANCE.md). You can also use the checklist without the harness.
+
 The writer loads these guides when the requested work needs them:
 
 | Guide | When it applies |
@@ -144,6 +153,10 @@ independent review, proof audits, migrations, or publication.
 
 ```text
 skills/
+├── check-research-paper-compliance/
+│   ├── SKILL.md
+│   └── agents/
+├── latex-paragraph-ids/
 ├── read-research-paper/
 │   ├── SKILL.md
 │   ├── agents/

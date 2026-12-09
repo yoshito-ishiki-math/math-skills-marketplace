@@ -78,7 +78,7 @@ def main():
     require(actual_files == expected_files,
             f"Unexpected or missing plugin files: {sorted(actual_files ^ expected_files)}")
 
-    expected = {"write-research-paper", "read-research-paper", "latex-paragraph-ids"}
+    expected = {"write-research-paper", "check-research-paper-compliance", "read-research-paper", "latex-paragraph-ids"}
     skills = list((plugin / "skills").glob("*/SKILL.md"))
     require({skill.parent.name for skill in skills} == expected, "Unexpected skill set")
     for skill in skills:

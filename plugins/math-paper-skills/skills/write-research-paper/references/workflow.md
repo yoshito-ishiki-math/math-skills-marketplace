@@ -343,9 +343,8 @@ replace it.
 ### Select checks once for the completed edit
 
 Group related repairs before validating. Select checks by the changed inputs
-and their consumers, not by the number of edited sentences. The standards in
-the paper-writing guide are questions for the same writer-side reading pass;
-do not reread the whole paper separately for each checklist or reference file.
+and their consumers, not by the number of edited sentences. After drafting run [writer compliance](../../check-research-paper-compliance/SKILL.md).
+Read the relevant passages separately for each concern and record evidence.
 A whole-paper request still requires whole-paper coverage.
 
 | Change | Required focus, in addition to applicable host checks |

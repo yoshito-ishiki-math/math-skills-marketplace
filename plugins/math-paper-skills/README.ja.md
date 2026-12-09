@@ -9,19 +9,22 @@
 | Skill | 役割 |
 |---|---|
 | [`write-research-paper`](skills/write-research-paper/SKILL.md) | 著者の指示に沿った数学論文の執筆・改訂、執筆側での説明の点検、指摘の整理と修正 |
+| [`check-research-paper-compliance`](skills/check-research-paper-compliance/SKILL.md) | 執筆者による規約点検と修正後の再検査 |
 | [`read-research-paper`](skills/read-research-paper/SKILL.md) | 明示的に委任された、固定版原稿の独立した説明レビュー。原稿は編集しません |
 | [`latex-paragraph-ids`](skills/latex-paragraph-ids/SKILL.md) | LaTeX原稿の段落に固定IDを導入・維持し、IDを指定した検索や編集を支援 |
 
 執筆と通常の点検・修正は、一つのエージェントで進める構成です。独立レビューは著者が明示的に委任した場合に使います。レビューには、順に初読する `continuous`、原稿全体の説明を検討する `editorial`、指定した修正箇所を確認する `delta` の3モードがあります。
 
-執筆用と読者用は共通の説明基準を相対パスで参照するため、**2つを一緒に導入し、リポジトリ内の配置を保ってください。** 説明のレビュー、証明の正しさ、原稿のビルド成功は別の確認です。
+執筆用・規約点検用・読者用は共通の説明基準を相対パスで参照するため、**3つを一緒に導入し、リポジトリ内の配置を保ってください。** 説明のレビュー、証明の正しさ、原稿のビルド成功は別の確認です。
+
+**v0.3.0** では、初稿後に[必須規則](skills/write-research-paper/references/mandatory-rules.md)を開き直して各工程を点検します。
 
 公開版 **v0.2.0** に、[六つの改稿例](skills/write-research-paper/references/worked-revisions.md)、[入力とともに変わる対象の記述](skills/write-research-paper/references/parameter-dependent-constructions.md)、[赤字の部分採用と対訳稿の同期手順](skills/write-research-paper/references/workflow.md#bilingual-revisions-and-kicho-redlines)を追加しました。[語彙索引](skills/write-research-paper/references/corpus-method.md)は、資料ファイルを直接指定する方法と、利用者が指定したプロファイルを読む方法のどちらでも作成できます。
 
 ## marketplaceから導入する（Codex）
 
 [Yoshito Ishiki Math marketplace](https://github.com/yoshito-ishiki-math/math-skills-marketplace)
-から **Math Paper Skills** を導入すると、執筆・独立レビュー・段落IDの3スキルを一緒に使えます。
+から **Math Paper Skills** を導入すると、執筆・規約点検・独立レビュー・段落IDの4スキルを一緒に使えます。
 `codex plugin` に対応する Codex CLI で、次を実行します。
 
 ```sh
@@ -51,6 +54,8 @@ git clone https://github.com/yoshito-ishiki-math/math-paper-skills.git
 mkdir -p "$HOME/.agents/skills"
 ln -sfn /absolute/path/to/math-paper-skills/skills/write-research-paper \
   "$HOME/.agents/skills/write-research-paper"
+ln -sfn /absolute/path/to/math-paper-skills/skills/check-research-paper-compliance \
+  "$HOME/.agents/skills/check-research-paper-compliance"
 ln -sfn /absolute/path/to/math-paper-skills/skills/read-research-paper \
   "$HOME/.agents/skills/read-research-paper"
 ```
@@ -72,6 +77,8 @@ ln -sfn /absolute/path/to/math-paper-skills/skills/latex-paragraph-ids \
 mkdir -p "$HOME/.claude/skills"
 ln -sfn /absolute/path/to/math-paper-skills/skills/write-research-paper \
   "$HOME/.claude/skills/write-research-paper"
+ln -sfn /absolute/path/to/math-paper-skills/skills/check-research-paper-compliance \
+  "$HOME/.claude/skills/check-research-paper-compliance"
 ln -sfn /absolute/path/to/math-paper-skills/skills/read-research-paper \
   "$HOME/.claude/skills/read-research-paper"
 ```
@@ -84,6 +91,7 @@ Codexでは `$write-research-paper`、Claude Codeでは `/write-research-paper` 
 
 依頼例は次のとおりです。
 
+- 「$check-research-paper-compliance を使って、原稿は変更せず、規約違反の候補を根拠とともに挙げて」
 - 「この原稿の第2節を改訂して。数学的な主張は保ち、変更箇所を説明して」
 - 「この固定版原稿を、独立した読者にeditorialモードでレビューさせて。原稿は変更しないで」
 - 「このLaTeX原稿に段落IDを導入して」

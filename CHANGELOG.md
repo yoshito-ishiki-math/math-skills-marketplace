@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — 2026-12-09
+
+- Import all 42 files from [v0.3.0](https://github.com/yoshito-ishiki-math/math-paper-skills/releases/tag/v0.3.0) at commit `43b617814b9e37a5e13f522f726cd0c5c7b18c4e`.
+- Add `check-research-paper-compliance`. The writer checks 16 rules after drafting, documents exceptions and revisits affected passages.
+- Preserve the separate, explicitly delegated independent review workflow.
+
 ## 0.2.0 — 2026-11-30
 
 - Import all 39 source files from [v0.2.0](https://github.com/yoshito-ishiki-math/math-paper-skills/releases/tag/v0.2.0) at commit `964f68bbfe6a37f200041f8eb6929ae946754759`.

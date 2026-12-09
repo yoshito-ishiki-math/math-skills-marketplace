@@ -27,11 +27,12 @@ codex plugin list --marketplace yoshito-ishiki-math --json
 
 ## Included plugin
 
-`math-paper-skills` version **0.2.0** installs these three skills together:
+`math-paper-skills` version **0.3.0** installs four skills together.
 
 | Skill | Purpose |
 | --- | --- |
 | `write-research-paper` | Owner-directed mathematics manuscript writing and revision |
+| `check-research-paper-compliance` | Check writing rules after drafting and verify repairs at affected passages |
 | `read-research-paper` | Explicitly delegated independent exposition review of a frozen manuscript |
 | `latex-paragraph-ids` | Kicho-managed paragraph-ID editing and release conventions |
 
@@ -42,7 +43,7 @@ The writer includes conditional guides for
 The local-conventions guide uses general examples; individual manuscript
 identities, notation inventories, and owner decisions stay in private records.
 
-The reader uses sibling-relative links to the writer's shared guidance.
+The checker and reader use sibling-relative links to the writer's shared guidance.
 The package preserves that layout. Exposition review does not certify proof
 validity. Optional corpus tools need owner-designated input; the package does
 not contain private manuscripts or a private corpus. Python 3.10 or later is
@@ -68,13 +69,13 @@ updating a reproducible manuscript workflow.
 
 The bundled files come from
 [yoshito-ishiki-math/math-paper-skills](https://github.com/yoshito-ishiki-math/math-paper-skills)
-at commit `964f68bbfe6a37f200041f8eb6929ae946754759`.
+at commit `43b617814b9e37a5e13f522f726cd0c5c7b18c4e`.
 That repository is a public derivative of
 [Haruhisa Enomoto's math-paper-skills](https://github.com/haruhisa-enomoto/math-paper-skills).
 Its original MIT license, attribution, and public-release notes are retained.
 
 [UPSTREAM.json](UPSTREAM.json) records the source revision, original Git blob
-identities, and SHA-256 hashes. All 39 imported files are preserved byte for byte.
+identities, and SHA-256 hashes. All 42 imported files are preserved byte for byte.
 The plugin manifest and icon are additions. Marketplace packaging is licensed
 under the root [MIT license](LICENSE); imported files retain their
 [source license](plugins/math-paper-skills/LICENSE).
