@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit a Mathematical Proof"
+  short_description: "Trace hypotheses, quantifiers, dependencies and gaps"
+  default_prompt: "Use $audit-mathematical-proof to check this proof without editing it. Identify the first unsupported inference and its effect on the conclusion."

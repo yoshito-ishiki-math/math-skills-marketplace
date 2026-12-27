@@ -12,10 +12,15 @@
 | [`check-research-paper-compliance`](skills/check-research-paper-compliance/SKILL.md) | 執筆者による規約点検と修正後の再検査 |
 | [`read-research-paper`](skills/read-research-paper/SKILL.md) | 明示的に委任された、固定版原稿の独立した説明レビュー。原稿は編集しません |
 | [`latex-paragraph-ids`](skills/latex-paragraph-ids/SKILL.md) | LaTeX原稿の段落に固定IDを導入・維持し、IDを指定した検索や編集を支援 |
+| [`audit-mathematical-proof`](skills/audit-mathematical-proof/SKILL.md) | 証明を仮定と量化に戻って検証し、根拠の不足と影響を示す |
+| [`audit-math-translation`](skills/audit-math-translation/SKILL.md) | 日英両方向の脱落・追加・意味の違いと採用した修正を照合する |
+| [`audit-math-citations`](skills/audit-math-citations/SKILL.md) | 各引用の書誌・原典の主張・仮定・適用を確認する |
 
 執筆と通常の点検・修正は、一つのエージェントで進める構成です。独立レビューは著者が明示的に委任した場合に使います。レビューには、順に初読する `continuous`、原稿全体の説明を検討する `editorial`、指定した修正箇所を確認する `delta` の3モードがあります。
 
 執筆用・規約点検用・読者用は共通の説明基準を相対パスで参照するため、**3つを一緒に導入し、リポジトリ内の配置を保ってください。** 説明のレビュー、証明の正しさ、原稿のビルド成功は別の確認です。
+
+**v0.4.0** で証明・対訳・引用の監査を追加しました。執筆者の点検は共通23項目と英語の仮定表現の計24項目です。監査のみの依頼では原稿を変更せず、複数の観点を調べた場合は個別に判定を示します。
 
 **v0.3.0** では、初稿後に[必須規則](skills/write-research-paper/references/mandatory-rules.md)を開き直して各工程を点検します。
 
@@ -24,7 +29,7 @@
 ## marketplaceから導入する（Codex）
 
 [Yoshito Ishiki Math marketplace](https://github.com/yoshito-ishiki-math/math-skills-marketplace)
-から **Math Paper Skills** を導入すると、執筆・規約点検・独立レビュー・段落IDの4スキルを一緒に使えます。
+から **Math Paper Skills** を導入すると、執筆・規約点検・独立レビュー・段落IDと監査3本の計7スキルを一緒に使えます。
 `codex plugin` に対応する Codex CLI で、次を実行します。
 
 ```sh
@@ -84,6 +89,8 @@ ln -sfn /absolute/path/to/math-paper-skills/skills/read-research-paper \
 ```
 
 段落IDを使う場合は、同じ方法で `latex-paragraph-ids` もリンクします。別のホストを使う場合は、そのホストのskill探索先に合わせてください。一つのクローンを共通の参照先にし、各研究プロジェクトへskill本体を複製しない運用を想定しています。
+
+監査を手動導入する場合も、必要な `skills/audit-…` フォルダに同様のリンクを作ります。同じ名前の監査スキルを別に導入している場合は使う版を一つ選んでください。対訳・引用の補助ツールは Python 3.10 以上の標準ライブラリで動きます。
 
 ## 使い方
 
@@ -157,7 +164,7 @@ marketplace版は公開コミットのスナップショットなので、この
 python3 -m unittest discover -s tests
 ```
 
-この検査はコーパスツールとskill内の参照先を確認します。段落IDの実装テストはKicho側で実行します。論文の数学的正しさを保証する検査ではなく、原稿のビルドや表示は、そのプロジェクトで確認してください。
+この検査は対訳・引用の抽出、規則表、コーパスツール、skill内の参照先を確認します。段落IDの実装テストはKicho側で実行します。論文の数学的正しさを保証する検査ではなく、原稿のビルドや表示は、そのプロジェクトで確認してください。
 
 ## ライセンス
 

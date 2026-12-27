@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit a Mathematical Translation"
+  short_description: "Compare claims, proofs, references and accepted revisions"
+  default_prompt: "Use $audit-math-translation to compare these two editions in both directions and report omissions or changes in meaning with paired locations."

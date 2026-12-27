@@ -27,7 +27,7 @@ codex plugin list --marketplace yoshito-ishiki-math --json
 
 ## 収録内容
 
-プラグイン `math-paper-skills` **0.3.0** に、次の4スキルを同梱しています。
+プラグイン `math-paper-skills` **0.4.0** に、次の7スキルを同梱しています。
 
 | スキル | 用途 |
 | --- | --- |
@@ -35,6 +35,11 @@ codex plugin list --marketplace yoshito-ishiki-math --json
 | `check-research-paper-compliance` | 執筆者による規約点検と修正後の利用箇所の再検査 |
 | `read-research-paper` | 明示的に委任された、凍結原稿の独立した文章レビュー |
 | `latex-paragraph-ids` | Kicho が管理する段落 ID の編集・提出規約 |
+| `audit-mathematical-proof` | 証明の仮定・推論・依存先を調べ、根拠が不足する箇所を示す |
+| `audit-math-translation` | 日英の対訳を両方向に読み、脱落・追加・採用した修正を照合する |
+| `audit-math-citations` | 引用ごとに書誌・原典の主張・仮定とその適用を確かめる |
+
+執筆者の点検は共通23項目と言語別の1項目です。監査だけを依頼した場合は原稿を変更しません。
 
 執筆用スキルには、必要に応じて読む
 [原稿の来歴](plugins/math-paper-skills/skills/write-research-paper/references/manuscript-provenance.md)、
@@ -43,7 +48,7 @@ codex plugin list --marketplace yoshito-ishiki-math --json
 の案内を含めています。原稿固有規則の例は一般化し、実際の原稿番号、
 記号一覧、個別の著者判断は私有の原稿記録で管理します。
 
-点検用とレビュー用のスキルが執筆基準を相対パスで参照するため、4スキルを一緒に
+点検用とレビュー用のスキルが執筆基準を相対パスで参照するため、7スキルを一緒に
 導入する構成です。文章レビューは証明の正しさを保証しません。
 個人の原稿やコーパスは含まれていません。任意のコーパス検索ツールには
 所有者が指定する入力が必要です。コーパスの補助スクリプトには Python 3.10 以上を
@@ -67,12 +72,12 @@ codex plugin add math-paper-skills@yoshito-ishiki-math
 ## 出典と配布範囲
 
 取得元は [yoshito-ishiki-math/math-paper-skills](https://github.com/yoshito-ishiki-math/math-paper-skills)
-のコミット `43b617814b9e37a5e13f522f726cd0c5c7b18c4e` です。
+のコミット `108d65c38cf683d64c8ae74b0abf21a7c62f9d75` です。
 同リポジトリは [Haruhisa Enomoto の math-paper-skills](https://github.com/haruhisa-enomoto/math-paper-skills)
 を基礎としています。元の MIT ライセンスと出典表示を保持しています。
 
 [UPSTREAM.json](UPSTREAM.json) に取得コミット、Git blob の識別子、SHA-256 を記録し、
-公開済みの42ファイルを無改変で同梱しています。プラグインの定義とアイコンを追加しました。
+公開済みの51ファイルを無改変で同梱しています。プラグインの定義とアイコンを追加しました。
 この配布構成にはルートの [MIT ライセンス](LICENSE)、取得元のファイルには
 [元のライセンス](plugins/math-paper-skills/LICENSE) が適用されます。
 

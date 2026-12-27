@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Mathematical Citations"
+  short_description: "Check cited results, hypotheses and their applications"
+  default_prompt: "Use $audit-math-citations to compare each citation with its source and report checked assumptions, problems and unresolved uses without editing the manuscript."

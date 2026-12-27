@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — 2026-12-27
+
+- Import all 51 files from [v0.4.0](https://github.com/yoshito-ishiki-math/math-paper-skills/releases/tag/v0.4.0) at commit `108d65c38cf683d64c8ae74b0abf21a7c62f9d75`.
+- Add separate proof, translation and citation audits and check 24 writing rules.
+- Validate the bundled inventory tools and run synthetic tests.
+
 ## 0.3.0 — 2026-12-09
 
 - Import all 42 files from [v0.3.0](https://github.com/yoshito-ishiki-math/math-paper-skills/releases/tag/v0.3.0) at commit `43b617814b9e37a5e13f522f726cd0c5c7b18c4e`.

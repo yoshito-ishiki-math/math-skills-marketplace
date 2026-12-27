@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "math-paper-skills",
-  "version": "0.3.0",
-  "description": "Skills for mathematics-paper writing, writer-side rule checks, explicitly delegated independent exposition review, and Kicho-managed paragraph-ID workflows.",
+  "version": "0.4.0",
+  "description": "Skills for mathematics-paper writing, writer-side rule checks, proof, translation and citation audits, explicitly delegated independent exposition review, and Kicho-managed paragraph-ID workflows.",
   "author": {
     "name": "Yoshito Ishiki",
     "url": "https://github.com/yoshito-ishiki-math"
@@ -10,21 +10,21 @@
   "homepage": "https://github.com/yoshito-ishiki-math/math-skills-marketplace",
   "repository": "https://github.com/yoshito-ishiki-math/math-skills-marketplace",
   "license": "MIT",
-  "keywords": ["mathematics", "latex", "writing", "exposition", "review"],
+  "keywords": ["mathematics", "latex", "writing", "exposition", "review", "audits"],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Math Paper Skills",
         "shortDescription": "Mathematics paper workflows",
-        "longDescription": "Draft and revise mathematics papers, check 16 writing rules and trace repairs to their uses, perform explicitly delegated independent exposition review, and use Kicho-managed paragraph-ID workflows. The writing, checking and reading skills share portable guidance and are installed together. Paragraph-ID commands and release cleanup require Kicho with its paraids command. Optional corpus tools use owner-designated input; no private corpus is bundled. Exposition review and software checks do not certify mathematical proofs.",
+        "longDescription": "Draft and revise mathematics papers, check 24 writing rules and trace repairs to their uses, perform explicitly delegated independent exposition review, and use Kicho-managed paragraph-ID workflows. Audit a proof, compare Japanese and English editions or check each citation against its source. The writing, checking and reading skills share portable guidance and are installed together. Paragraph-ID commands and release cleanup require Kicho with its paraids command. Optional corpus tools use owner-designated input; no private corpus is bundled. Exposition review and software checks do not certify mathematical proofs.",
         "developerName": "Yoshito Ishiki",
         "category": "Productivity",
-        "capabilities": ["Writing", "Rule checks", "Exposition review", "LaTeX paragraph IDs"],
+        "capabilities": ["Writing", "Rule checks", "Exposition review", "Proof, translation and citation audits", "LaTeX paragraph IDs"],
         "websiteURL": "https://github.com/yoshito-ishiki-math/math-skills-marketplace",
         "supportURL": "https://github.com/yoshito-ishiki-math/math-skills-marketplace/issues",
         "defaultPrompt": [
           "Revise this mathematics manuscript, preserve its mathematical content, then check the writing rules and verify repairs.",
-          "Run an explicitly delegated independent exposition review of a frozen mathematics manuscript.",
+          "Audit this proof without editing the manuscript. Identify missing steps and unresolved dependencies.",
           "Set up stable paragraph IDs in my LaTeX manuscript."
         ],
         "brandColor": "#1B365D",

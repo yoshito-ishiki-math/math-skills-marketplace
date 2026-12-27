@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/yoshito-ishiki-math/math-paper-skills",
-  "revision": "43b617814b9e37a5e13f522f726cd0c5c7b18c4e",
+  "revision": "108d65c38cf683d64c8ae74b0abf21a7c62f9d75",
   "plugin": "math-paper-skills",
-  "plugin_version": "0.3.0",
+  "plugin_version": "0.4.0",
   "files": [
     {
       "path": ".gitignore",
@@ -18,21 +18,21 @@
     },
     {
       "path": "PUBLIC-RELEASE.md",
-      "git_blob_sha1": "353381711be193ef2609af5712b280303ef508f1",
-      "size": 3638,
-      "sha256": "4bcde3e1c97c8d0b4e7e33bf5192a63a434eb79d6180a1dba51f8d9f990dcbc3"
+      "git_blob_sha1": "68d200427b40f0168211c810a5c35d0ef0f08834",
+      "size": 3932,
+      "sha256": "11055d08ffc0cdf1bb6cc265edebcc4b18f9762005af81580ebb43efd0f4745b"
     },
     {
       "path": "README.ja.md",
-      "git_blob_sha1": "718d3ebdbf211c98b20032ff6947b522cf73c311",
-      "size": 12899,
-      "sha256": "f53cc8924de7a73f05b1f4a1fa0db6b7d1c0027a7ff5ca37867ad940bf0a32f0"
+      "git_blob_sha1": "6c46f0c4332d0df6b4b7e416fa4efcaec8fb4b40",
+      "size": 14014,
+      "sha256": "ce7d704339250c56ab69bbc0b75ff7de020f3a8c2c845fac0c8ea151c829b813"
     },
     {
       "path": "README.md",
-      "git_blob_sha1": "d1ca4f6901fbd09e96a15e01af1719d7facdc48a",
-      "size": 8840,
-      "sha256": "c57be6cb16e19609c0a55f4d629fe8b6772a5c28ef7c3868595f0071612c690c"
+      "git_blob_sha1": "d72bc644653384389e925d14be93a54caf9cde30",
+      "size": 10406,
+      "sha256": "769514ecd8e344f8628ebcec9d69e03e8051811ddff5524998caf750ec3ad7c5"
     },
     {
       "path": "examples/author-style.md",
@@ -41,10 +41,58 @@
       "sha256": "851fc64e5158381426d8fa1adb593ee4f39b5bb8253730ae31268332d7f83b4f"
     },
     {
+      "path": "skills/audit-math-citations/SKILL.md",
+      "git_blob_sha1": "fddbf79aaeb650098073fc0c35a0ff4ba5c8a707",
+      "size": 3239,
+      "sha256": "d94090748de64e3b363582a5ec83da25f0c8e7d10c53a6a9f570b06879c0500a"
+    },
+    {
+      "path": "skills/audit-math-citations/agents/openai.yaml",
+      "git_blob_sha1": "3d383b5aa2c7723f8fa1e9495358ba84cf2aa500",
+      "size": 316,
+      "sha256": "0ecb48d11fbfba27043271206ce36f3daf13e535d243655e59d79266fb643448"
+    },
+    {
+      "path": "skills/audit-math-citations/scripts/citation_inventory.py",
+      "git_blob_sha1": "710528e7a0bce54829cc63b20d441d625afc4d78",
+      "size": 5067,
+      "sha256": "30d9100f333b194168271a9d313f686b4a2807c7b737c1d7d023a6520b85216d"
+    },
+    {
+      "path": "skills/audit-math-translation/SKILL.md",
+      "git_blob_sha1": "08ee4148f4ea711e5589930d22407925cb22a084",
+      "size": 2940,
+      "sha256": "048011cd13e81c2783517752db2e3cb3d0db04a10bd1854b1c8429b2dcc618f4"
+    },
+    {
+      "path": "skills/audit-math-translation/agents/openai.yaml",
+      "git_blob_sha1": "c31a629b8b259fd8c62da071d513ed488a86f5e1",
+      "size": 306,
+      "sha256": "b8581aeca1d1571b94dc40177feb276a7a1248a346bb63f854b9a3c81011a00f"
+    },
+    {
+      "path": "skills/audit-math-translation/scripts/compare_editions.py",
+      "git_blob_sha1": "04f5b6e2b71473cd6d25f4f5fbbb084e9b7b232a",
+      "size": 6690,
+      "sha256": "a8136476419b67288aaa1422787bef380a2f196612abaec2f3b5f2ad285c9bee"
+    },
+    {
+      "path": "skills/audit-mathematical-proof/SKILL.md",
+      "git_blob_sha1": "4512b141208fa0828c8cdae7c4aec347a408da91",
+      "size": 3690,
+      "sha256": "26eb905f2aad509cce21dd9ff5c01b5b535b0bc4085be49bf1cd3ad2e7f52027"
+    },
+    {
+      "path": "skills/audit-mathematical-proof/agents/openai.yaml",
+      "git_blob_sha1": "ade17be514cfa8a7a5d6e0e32b5b2bfd0ed0bae3",
+      "size": 297,
+      "sha256": "bdb7a29d39613c182521334540b768bcdd150357cdb35b5484b81d749c9bc9bb"
+    },
+    {
       "path": "skills/check-research-paper-compliance/SKILL.md",
-      "git_blob_sha1": "34bdc0d0618b0b2d829dc7b33da39d2feb72f55e",
-      "size": 3441,
-      "sha256": "6b8a522196dcc8920bbc4b84ba3d064066f6bf2a1577d26f85166345be5d4e7d"
+      "git_blob_sha1": "a9e9546f7eee9aeb46cabbfb136c61d69911cbc2",
+      "size": 4200,
+      "sha256": "6da1e936d954f703848b4d9867ce8f7150b11a9abef015e7b02ab6250a84a920"
     },
     {
       "path": "skills/check-research-paper-compliance/agents/openai.yaml",
@@ -96,9 +144,9 @@
     },
     {
       "path": "skills/write-research-paper/SKILL.md",
-      "git_blob_sha1": "cc6c4011f95f27a7132a52205bbdb692311ed922",
-      "size": 7865,
-      "sha256": "13a6bcd7080c546fb8ede9afbe7be37c1738d1cedaf2a45063176b6486638ea8"
+      "git_blob_sha1": "16af9f74e83c38854e7286e4d54fbd8114f101f1",
+      "size": 8348,
+      "sha256": "8e0120b1846a2208d8c39ac069d865cdf260a14282ad137d6ba46ace11241009"
     },
     {
       "path": "skills/write-research-paper/agents/openai.yaml",
@@ -168,9 +216,9 @@
     },
     {
       "path": "skills/write-research-paper/references/mandatory-rules.md",
-      "git_blob_sha1": "91d72045c500999e13b7622bdd76e03b8b8fbf71",
-      "size": 3639,
-      "sha256": "ba7ef7e9012cb15062e7bfdb282c9fe7771aaa8e82fb99838952bce40105a4d7"
+      "git_blob_sha1": "4d4a88941f9e068a09cb0349b29bef16acdfd70e",
+      "size": 5267,
+      "sha256": "7d499780f963f860bd49398f4f8dd825aed2ac46dd62d19b81821261d1961be9"
     },
     {
       "path": "skills/write-research-paper/references/manuscript-local-conventions.md",
@@ -249,6 +297,12 @@
       "git_blob_sha1": "cabb7cfd668bfa4cfc8b6be632548ce64f7786f5",
       "size": 7461,
       "sha256": "515e99d294885da502c7a0c6a46e703bd6cef8d5b58d29ac7885276b6aa316dd"
+    },
+    {
+      "path": "tests/test_audit_tools.py",
+      "git_blob_sha1": "63621c503b7305d11c09167fefb2b921f3ea0ea6",
+      "size": 4451,
+      "sha256": "f4dce332658b3d9dbaf3635bc0ea9d8e27d6650c90904e776b98ab651ae27c73"
     },
     {
       "path": "tests/test_portable_tools.py",

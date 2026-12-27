@@ -7,8 +7,7 @@ The original MIT license and attribution are retained. The added workflows are
 portable extracts; private research records, identifying author-profile details, source corpora,
 and private development history are not included. See [PUBLIC-RELEASE.md](PUBLIC-RELEASE.md).
 
-Portable agent skills for owner-directed mathematics-paper writing
-and independent exposition review:
+This package includes seven skills for mathematics papers.
 
 - `write-research-paper` drafts and revises a live LaTeX manuscript, supervises
   independent review, adjudicates findings, and carries accepted edits through
@@ -17,11 +16,18 @@ and independent exposition review:
 - `read-research-paper` performs an isolated continuous first reading,
   skeptical editorial review, or bounded delta regression of a frozen
   manuscript without editing it.
+- `latex-paragraph-ids` supports paragraph identifiers in Kicho projects.
+- [`audit-mathematical-proof`](skills/audit-mathematical-proof/SKILL.md) — Reconstruct a proof and locate unsupported inferences and dependencies.
+- [`audit-math-translation`](skills/audit-math-translation/SKILL.md) — Compare Japanese and English editions in both directions, including accepted revisions.
+- [`audit-math-citations`](skills/audit-math-citations/SKILL.md) — Check each use against the cited edition, theorem, assumptions and application.
 
 The writer owns the shared mathematical-paper exposition standard. The reader
 loads that standard through a sibling-relative link while remaining isolated
 from the writer workflow and project state. Install the three writing and review skills together and
 keep their directory layout unchanged.
+
+Version **0.4.0** adds three specialized audits and a 24-rule checklist.
+For example, ask “Use `$audit-math-citations` to check how Lemma 2 uses the cited theorem. Show where each assumption holds.” The audits leave the manuscript untouched unless you request edits. A combined request gets separate findings for each question.
 
 Version **0.3.0** separates drafting from [rule-by-rule checks](skills/write-research-paper/references/mandatory-rules.md). Use `$check-research-paper-compliance` for a read-only check. The optional author profile remains opt-in.
 
@@ -30,7 +36,7 @@ Version **0.2.0** includes [six worked revisions](skills/write-research-paper/re
 ## Install through the Codex marketplace
 
 The [Yoshito Ishiki Math marketplace](https://github.com/yoshito-ishiki-math/math-skills-marketplace)
-installs the writing, compliance, independent-review, and paragraph-ID skills together as
+installs all seven skills together as
 the **Math Paper Skills** plugin. With a Codex CLI that supports `codex plugin`, run:
 
 ```sh
@@ -83,6 +89,18 @@ Invocation syntax is host-specific. In Codex, use `$write-research-paper` or
 `/read-research-paper`. A host may also select them from their descriptions.
 Start a new session or use the host's skill-refresh mechanism if an update does
 not appear immediately.
+
+## Optional audits
+
+For a manual installation, link the desired `audit-` directories under `skills/`
+using the same method as above. Choose one copy for each skill name if another
+package already supplies it. The [citation inventory](skills/audit-math-citations/scripts/citation_inventory.py)
+and [edition comparison](skills/audit-math-translation/scripts/compare_editions.py)
+use the Python 3.10+ standard library. Check each reported candidate in the
+source. Equal counts alone cannot establish a correct translation or citation.
+
+Run `python3 -B -m unittest discover -s tests` from this checkout for synthetic
+examples covering both tools, the checklist, skill links and the corpus tools.
 
 ## Optional paragraph IDs and private corpus tools
 
@@ -153,6 +171,9 @@ independent review, proof audits, migrations, or publication.
 
 ```text
 skills/
+├── audit-mathematical-proof/
+├── audit-math-translation/
+├── audit-math-citations/
 ├── check-research-paper-compliance/
 │   ├── SKILL.md
 │   └── agents/

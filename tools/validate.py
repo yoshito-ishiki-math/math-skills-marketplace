@@ -79,6 +79,13 @@ def main():
             f"Unexpected or missing plugin files: {sorted(actual_files ^ expected_files)}")
 
     expected = {"write-research-paper", "check-research-paper-compliance", "read-research-paper", "latex-paragraph-ids"}
+    expected.update({"audit-mathematical-proof", "audit-math-translation", "audit-math-citations"})
+    checklist, = (plugin / "skills").glob("write-*/references/mandatory-rules.md")
+    rule_ids = re.findall(r"^- \*\*([a-z]+\.[a-z-]+)\*\* .+$", checklist.read_text(), re.M)
+    require(len(rule_ids) == len(set(rule_ids)) == 24, "Incomplete or duplicate writing rules")
+    for script in ("audit-math-citations/scripts/citation_inventory.py",
+                   "audit-math-translation/scripts/compare_editions.py"):
+        require((plugin / "skills" / script).is_file(), f"Missing inventory tool: {script}")
     skills = list((plugin / "skills").glob("*/SKILL.md"))
     require({skill.parent.name for skill in skills} == expected, "Unexpected skill set")
     for skill in skills:

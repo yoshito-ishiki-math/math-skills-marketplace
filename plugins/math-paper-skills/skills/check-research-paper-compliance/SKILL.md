@@ -23,3 +23,9 @@ Keep this in the writer's context. A check-only request leaves the manuscript an
 4. Inspect each candidate in context. For instance, `\overline` may denote conjugation. Explain retained exceptions and false positives. Never replace a token solely to clear a warning.
 5. Repair authorized defects. Rescan the final inputs, trace findings to repairs and downstream uses, and repeat affected passes. Record this comparison in `regression.uses`, including when nothing changed. Keep unresolved findings open.
 6. Verify the record against current inputs. Summarize coverage, rule evidence, exceptions and open items. Keep small corrections in temporary notes. Do not claim compliance with unresolved items.
+
+## Scope and evidence
+
+- For `metric-hyphen` inspect the symbol in context. `\(d_X\)-open ball` may use a metric while `$G$-delta` can name a class of sets. For a checked rule give an in-scope `file:line` and a reason, for example “`body.tex:4` defines the metric used on both sides of the next inclusion.”
+- For repeated checks record the revision, coverage, findings, actions and follow-up for each pass. Searches and builds alone do not count as passes. Independent reading requires explicit delegation.
+- When the request also concerns proof validity, translation fidelity or theorem applications, use `audit-mathematical-proof`, `audit-math-translation` or `audit-math-citations` as available. Keep these judgments separate from writing compliance.

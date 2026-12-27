@@ -20,6 +20,11 @@ Version 0.2.0 adds independently written mathematical examples, parameter-depend
 
 Version 0.3.0 separates the writer’s checklist and post-draft verification from the independent reader. The checklist is portable and preserves the choice of profile.
 
+Version 0.4.0 adds proof, translation and citation audits. The citation and
+edition tools take explicitly listed files. Regression examples use invented
+labels, revisions and bibliographic keys. The shared checklist retains the
+host's choice of mathematical and typesetting conventions.
+
 ## Excluded material
 
 Identifying author-profile details, manuscript corpora and quotations, derived vocabulary
@@ -53,8 +58,8 @@ services require their own project-specific setup and validation.
 
 ## Release checks
 
-3 synthetic corpus/link tests passed after paragraph-ID runtime tests moved to Kicho.
-All four skill packages passed the skill validator.
+Version 0.4.0 passed eight tests for the corpus tools, links, checklist and
+audit helpers. All seven skill packages passed the skill validator.
 The release file scan found no configured personal identifiers, local home paths,
 private-key blocks, or recognized access-token patterns. This scan is bounded
 by its patterns; it is not a guarantee about arbitrary future additions.

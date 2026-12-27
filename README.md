@@ -27,7 +27,7 @@ codex plugin list --marketplace yoshito-ishiki-math --json
 
 ## Included plugin
 
-`math-paper-skills` version **0.3.0** installs four skills together.
+`math-paper-skills` version **0.4.0** installs seven skills together.
 
 | Skill | Purpose |
 | --- | --- |
@@ -35,6 +35,11 @@ codex plugin list --marketplace yoshito-ishiki-math --json
 | `check-research-paper-compliance` | Check writing rules after drafting and verify repairs at affected passages |
 | `read-research-paper` | Explicitly delegated independent exposition review of a frozen manuscript |
 | `latex-paragraph-ids` | Kicho-managed paragraph-ID editing and release conventions |
+| `audit-mathematical-proof` | Reconstruct a proof and locate gaps or unresolved dependencies |
+| `audit-math-translation` | Compare Japanese and English editions and trace accepted revisions |
+| `audit-math-citations` | Verify the source, hypotheses and application at each citation |
+
+The writing checklist has 23 shared rules and one language-specific rule. A standalone audit leaves the manuscript untouched.
 
 The writer includes conditional guides for
 [manuscript provenance](plugins/math-paper-skills/skills/write-research-paper/references/manuscript-provenance.md),
@@ -69,13 +74,13 @@ updating a reproducible manuscript workflow.
 
 The bundled files come from
 [yoshito-ishiki-math/math-paper-skills](https://github.com/yoshito-ishiki-math/math-paper-skills)
-at commit `43b617814b9e37a5e13f522f726cd0c5c7b18c4e`.
+at commit `108d65c38cf683d64c8ae74b0abf21a7c62f9d75`.
 That repository is a public derivative of
 [Haruhisa Enomoto's math-paper-skills](https://github.com/haruhisa-enomoto/math-paper-skills).
 Its original MIT license, attribution, and public-release notes are retained.
 
 [UPSTREAM.json](UPSTREAM.json) records the source revision, original Git blob
-identities, and SHA-256 hashes. All 42 imported files are preserved byte for byte.
+identities, and SHA-256 hashes. All 51 imported files are preserved byte for byte.
 The plugin manifest and icon are additions. Marketplace packaging is licensed
 under the root [MIT license](LICENSE); imported files retain their
 [source license](plugins/math-paper-skills/LICENSE).

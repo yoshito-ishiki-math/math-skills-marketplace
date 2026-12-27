@@ -10,6 +10,11 @@ scope, authorial voice, and explicit decisions. Ordinary work stays with one
 writer. Review evidence, edit authority, mathematical correctness, and build
 health remain separate.
 
+Start a rule-only check with `check-research-paper-compliance`. For proof
+validity, translation fidelity or source use, use `audit-mathematical-proof`,
+`audit-math-translation` or `audit-math-citations` when available. Share
+locations across combined requests and report each judgment separately.
+
 ## Separate drafting from compliance
 
 1. Open [mandatory rules](references/mandatory-rules.md) first. Use the routing below to read the current sources. List the applicable rules, paper-specific decisions and target passages in working notes.
@@ -26,10 +31,14 @@ context; ask only when a missing owner decision materially affects the work.
 Continue independent in-scope work while that decision is pending.
 
 - Read the host instructions and the paper's current records and local overlay.
-- Before substantive manuscript drafting, revision, or exposition review, read
-  the complete [author profile](references/author-style.md) and
-  [paper-writing guide](references/paper-writing.md). Reuse unchanged copies during drafting. An exact mechanical correction needs the local
-  context and applicable rules, not an unrelated whole-paper review.
+- For an exact correction read the applicable rules, surrounding text and affected uses.
+- For a partial revision follow the checklist to the relevant sections of the
+  [author profile](references/author-style.md) and
+  [paper-writing guide](references/paper-writing.md). Trace changes in
+  hypotheses, symbols or numbering to their uses.
+- For a new manuscript or a full rewrite read both guides in full. Widen
+  coverage when applicability is unclear. Honor explicit reading requirements
+  and reuse unchanged material during drafting.
 - When a passage is unclear, identify the object or inference a reader cannot
   recover. Consult the [six worked revisions](references/worked-revisions.md)
   to decide when to show a calculation, specify an application of a source,
